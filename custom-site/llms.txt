@@ -1,0 +1,45 @@
+# Vivideo Status
+
+> The official status page of Vivideo, the AI video generator platform (https://vivideo.ai). It shows whether each Vivideo service is up, how much uptime it has had, how fast it responds, and which days had an incident.
+
+This file explains the status page. It does not say what the status is right now. For the status of each service, read https://status.vivideo.ai/summary.json (described below) and never guess it from this file.
+
+- Status page: https://status.vivideo.ai/
+- Status of every service as JSON: https://status.vivideo.ai/summary.json
+- Report a problem or ask for status updates by email: support@vivideo.ai
+- Operated by: Vivideo (https://vivideo.ai)
+
+## Services that are monitored
+
+- [Vivideo Landing](https://vivideo.ai): the public website.
+- [Vivideo Web App](https://app.vivideo.ai): the app where people create videos.
+- [Vivideo Developers](https://developers.vivideo.ai): the developer and API documentation site.
+- [Vivideo Partners](https://partners.vivideo.ai): the partner site.
+
+## How monitoring works
+
+- Each service is checked automatically every 5 minutes. A check loads the service's address and records whether it answered and how long it took.
+- The checks run on GitHub Actions with the open-source tool Upptime. They run outside Vivideo's own servers, so the status page keeps working when a Vivideo service is down.
+- The page and summary.json are rebuilt at least once a day, so they can lag behind the newest checks.
+
+## What the page shows
+
+- **Banner.** "We're fully operational" when every service is up, "Some systems are degraded" when at least one service is degraded and none is down, "We are experiencing issues" when at least one service is down.
+- **System status.** One row per service with its uptime and a bar for each day. A day is "Operational" with no downtime, "Degraded" with under 60 minutes of downtime, and "Downtime" with 60 minutes or more.
+- **Past incidents.** One entry for each service and day that had downtime, with the number of minutes affected. "No incidents reported." means no downtime has been recorded.
+
+## summary.json
+
+A JSON array with one object per monitored service:
+
+- `name`, `url`, `slug`: the service.
+- `status`: `up`, `degraded` or `down` at the time the file was built.
+- `uptime`: uptime since monitoring began, as a percentage. `uptimeDay`, `uptimeWeek`, `uptimeMonth` and `uptimeYear` cover the last day, week, month and year.
+- `time`: average response time in milliseconds since monitoring began. `timeDay`, `timeWeek`, `timeMonth` and `timeYear` cover the same periods.
+- `dailyMinutesDown`: minutes of downtime per day, keyed by date (`YYYY-MM-DD`). A day that is missing had no downtime.
+
+## Related
+
+- [Vivideo](https://vivideo.ai): the product website. Its own summary for AI assistants is at https://vivideo.ai/llms.txt.
+- [Vivideo Trust Center](https://trust.vivideo.ai): security, privacy and compliance.
+- [Vivideo Developers](https://developers.vivideo.ai): API documentation.
