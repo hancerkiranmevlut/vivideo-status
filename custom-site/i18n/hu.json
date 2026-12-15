@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "A Vivideo állapotoldala",
+    "description": "Az összes Vivideo-szolgáltatás aktuális állapota: működik-e, mennyi a rendelkezésre állása és a válaszideje, és mely napokon volt leállás.",
+    "siteName": "A Vivideo állapotoldala"
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomra",
+    "tag": "Állapot",
+    "language": "Nyelv",
+    "report": "Hiba bejelentése",
+    "reportSubject": "Hiba bejelentése",
+    "subscribe": "Feliratkozás az értesítésekre",
+    "subscribeShort": "Feliratkozás",
+    "subscribeSubject": "Feliratkozás az állapotértesítésekre",
+    "sections": "Állapotoldal",
+    "overview": "Áttekintés",
+    "services": "Szolgáltatások",
+    "incidents": "Korábbi incidensek",
+    "help": "Súgó"
+  },
+  "hero": {
+    "eyebrow": "Rendszerállapot",
+    "title": "A Vivideo állapotoldala",
+    "lead": "Itt látható, hogy működik-e az egyes Vivideo-szolgáltatások mindegyike, mennyi a rendelkezésre állásuk és a válaszidejük, valamint mely napokon volt leállás. Minden szolgáltatást 5 percenként ellenőrzünk a Vivideo saját szerverein kívülről.",
+    "loadingTitle": "Állapot betöltése…",
+    "loadingText": "A legfrissebb ellenőrzési eredmények lekérése."
+  },
+  "facts": {
+    "title": "Áttekintés",
+    "count": "Figyelt szolgáltatások",
+    "up": "Működő szolgáltatások",
+    "uptime": "Átlagos rendelkezésre állás",
+    "time": "Átlagos válaszidő",
+    "interval": "Ellenőrzés gyakorisága",
+    "intervalValue": "5 percenként",
+    "since": "A megfigyelés kezdete"
+  },
+  "services": {
+    "eyebrow": "Szolgáltatások",
+    "title": "Rendelkezésre állás szolgáltatásonként",
+    "lead": "Minden sáv egy napot jelöl. A napi állapot megtekintéséhez mutasson a sávra, vagy koppintson rá.",
+    "cardTitle": "Napi állapot",
+    "earlier": "Korábbi napok",
+    "later": "Későbbi napok",
+    "loading": "Állapot betöltése…",
+    "legend": "Jelmagyarázat",
+    "legendUp": "Működik",
+    "legendDegraded": "Korlátozott működés (60 percnél rövidebb leállás)",
+    "legendDown": "Leállás (legalább 60 perc)",
+    "legendNone": "Nincs adat",
+    "note": "A rendelkezésre állás és a válaszidő a megfigyelés kezdete óta mért átlagok. Az oldal legalább naponta egyszer újragenerálódik, így előfordulhat, hogy a legfrissebb ellenőrzések eredményei még nem láthatók."
+  },
+  "incidents": {
+    "eyebrow": "Előzmények",
+    "title": "Korábbi incidensek",
+    "lead": "Minden rögzített leállás nap és szolgáltatás szerint, a legfrissebbekkel kezdve."
+  },
+  "help": {
+    "title": "Segítségre van szüksége?",
+    "text": "Ha úgy látja, hogy valami nincs rendben, csapatunk segít. Írjon az ügyfélszolgálatnak, és utánanézünk.",
+    "report": "Hiba bejelentése",
+    "contact": "Kapcsolat az ügyfélszolgálattal",
+    "contactSubject": "Segítség az állapotoldallal kapcsolatban"
+  },
+  "footer": {
+    "rights": "Minden jog fenntartva.",
+    "operatedBy": "A Vivideo fejlesztője és üzemeltetője a Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Súgóközpont",
+    "trust": "Bizalmi központ",
+    "privacySite": "Adatvédelem",
+    "brand": "Márka",
+    "community": "Közösség",
+    "status": "Állapot",
+    "developers": "Fejlesztőknek",
+    "legalTitle": "Jogi információk",
+    "terms": "Szolgáltatási feltételek",
+    "privacy": "Adatvédelmi tájékoztató",
+    "contact": "Kapcsolat az ügyfélszolgálattal"
+  },
+  "js": {
+    "status": {
+      "up": "Működik",
+      "degraded": "Korlátozott",
+      "down": "Leállás",
+      "none": "Nincs adat",
+      "unknown": "Ismeretlen"
+    },
+    "banner": {
+      "upTitle": "Minden rendszerünk zavartalanul működik",
+      "upText": "Nincs tudomásunk a rendszereinket érintő problémáról.",
+      "degradedTitle": "Egyes rendszerek működése korlátozott",
+      "degradedText": "Tudunk az egyes szolgáltatásokat érintő teljesítményproblémákról.",
+      "downTitle": "Működési problémákat tapasztalunk",
+      "downText": "Egyes Vivideo-szolgáltatások jelenleg nem érhetők el.",
+      "unknownTitle": "Az állapotadatok nem érhetők el",
+      "unknownText": "A legfrissebb ellenőrzési eredményeket nem sikerült betölteni. Próbálja újra néhány perc múlva."
+    },
+    "unavailable": "Nem érhető el",
+    "upOfTotal": "{up} / {total}",
+    "updated": "Adatok frissítve: {time}",
+    "uptime": "<b>{value}</b> rendelkezésre állás",
+    "response": "<b>{value}</b> átlagos válaszidő",
+    "today": "Ma",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Leállás: {duration}",
+    "incidentDown": "Leállás – {service}",
+    "incidentDegraded": "Csökkent teljesítmény – {service}",
+    "incidentAffected": "Az érintettség időtartama: {duration}",
+    "historyErrorTitle": "Az incidenselőzményeket nem sikerült betölteni.",
+    "historyErrorText": "Próbálja újra néhány perc múlva.",
+    "noIncidentsTitle": "Nincs bejelentett incidens.",
+    "noIncidentsText": "A megfigyelés kezdete óta egyik szolgáltatásnál sem rögzítettünk leállást."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Estado de Vivideo",
+    "description": "Estado en tiempo real de cada servicio de Vivideo: si está operativo ahora mismo, su disponibilidad y tiempo de respuesta, y todos los días con interrupciones.",
+    "siteName": "Estado de Vivideo"
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "tag": "Estado",
+    "language": "Idioma",
+    "report": "Informar de un problema",
+    "reportSubject": "Informar de un problema",
+    "subscribe": "Suscribirse a las actualizaciones",
+    "subscribeShort": "Suscribirse",
+    "subscribeSubject": "Suscribirse a las actualizaciones de estado",
+    "sections": "Página de estado",
+    "overview": "Resumen",
+    "services": "Servicios",
+    "incidents": "Incidentes anteriores",
+    "help": "Ayuda"
+  },
+  "hero": {
+    "eyebrow": "Estado del sistema",
+    "title": "Estado de Vivideo",
+    "lead": "Consulte si cada servicio de Vivideo está operativo ahora mismo, su disponibilidad y tiempo de respuesta, y todos los días con interrupciones. Cada servicio se comprueba cada 5 minutos desde fuera de los servidores de Vivideo.",
+    "loadingTitle": "Cargando el estado…",
+    "loadingText": "Obteniendo los resultados de las últimas comprobaciones."
+  },
+  "facts": {
+    "title": "De un vistazo",
+    "count": "Servicios supervisados",
+    "up": "Servicios operativos",
+    "uptime": "Disponibilidad media",
+    "time": "Tiempo medio de respuesta",
+    "interval": "Intervalo entre comprobaciones",
+    "intervalValue": "Cada 5 minutos",
+    "since": "Supervisión desde"
+  },
+  "services": {
+    "eyebrow": "Servicios",
+    "title": "Disponibilidad por servicio",
+    "lead": "Una barra por día. Sitúe el puntero sobre una barra o tóquela para consultar ese día.",
+    "cardTitle": "Estado diario",
+    "earlier": "Días anteriores",
+    "later": "Días posteriores",
+    "loading": "Cargando el estado…",
+    "legend": "Leyenda",
+    "legendUp": "Operativo",
+    "legendDegraded": "Degradado (menos de 60 minutos de interrupción)",
+    "legendDown": "Interrupción (60 minutos o más)",
+    "legendNone": "Sin datos",
+    "note": "La disponibilidad y el tiempo de respuesta son promedios desde el inicio de la supervisión. La página se regenera al menos una vez al día, por lo que puede no reflejar las comprobaciones más recientes."
+  },
+  "incidents": {
+    "eyebrow": "Historial",
+    "title": "Incidentes anteriores",
+    "lead": "Todos los servicios y días con interrupciones registradas, del más reciente al más antiguo."
+  },
+  "help": {
+    "title": "¿Necesita ayuda?",
+    "text": "Si algo no parece funcionar bien, nuestro equipo está a su disposición. Escriba a soporte y lo revisaremos.",
+    "report": "Informar de un problema",
+    "contact": "Contactar con soporte",
+    "contactSubject": "Ayuda con la página de estado"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "operatedBy": "Vazo, Inc. desarrolla y gestiona Vivideo.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Centro de ayuda",
+    "trust": "Centro de confianza",
+    "privacySite": "Privacidad",
+    "brand": "Marca",
+    "community": "Comunidad",
+    "status": "Estado",
+    "developers": "Desarrolladores",
+    "legalTitle": "Información legal",
+    "terms": "Condiciones del servicio",
+    "privacy": "Política de privacidad",
+    "contact": "Contactar con soporte"
+  },
+  "js": {
+    "status": {
+      "up": "Operativo",
+      "degraded": "Degradado",
+      "down": "Interrupción",
+      "none": "Sin datos",
+      "unknown": "Desconocido"
+    },
+    "banner": {
+      "upTitle": "Todos los sistemas están operativos",
+      "upText": "No tenemos constancia de problemas que afecten a nuestros sistemas.",
+      "degradedTitle": "Algunos sistemas presentan un rendimiento degradado",
+      "degradedText": "Tenemos constancia de problemas de rendimiento que afectan a algunos servicios.",
+      "downTitle": "Estamos experimentando problemas",
+      "downText": "Algunos servicios de Vivideo no están disponibles en este momento.",
+      "unknownTitle": "Los datos de estado no están disponibles",
+      "unknownText": "No se pudieron cargar las últimas comprobaciones. Vuelva a intentarlo en unos minutos."
+    },
+    "unavailable": "No disponible",
+    "upOfTotal": "{up} de {total}",
+    "updated": "Datos actualizados: {time}",
+    "uptime": "<b>{value}</b> de disponibilidad",
+    "response": "<b>{value}</b> de tiempo medio de respuesta",
+    "today": "Hoy",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} de interrupción",
+    "incidentDown": "Interrupción en {service}",
+    "incidentDegraded": "Rendimiento degradado en {service}",
+    "incidentAffected": "{duration} de afectación",
+    "historyErrorTitle": "No se pudo cargar el historial de incidentes.",
+    "historyErrorText": "Vuelva a intentarlo en unos minutos.",
+    "noIncidentsTitle": "No se han notificado incidentes.",
+    "noIncidentsText": "No se han registrado interrupciones en ningún servicio desde que comenzó la supervisión."
+  }
+}

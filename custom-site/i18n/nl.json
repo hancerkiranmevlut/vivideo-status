@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo-statuspagina",
+    "description": "Actuele status van elke Vivideo-dienst: of de dienst nu beschikbaar is, de uptime en responstijd, en alle dagen met downtime.",
+    "siteName": "Vivideo-statuspagina"
+  },
+  "nav": {
+    "skip": "Naar de inhoud",
+    "tag": "Status",
+    "language": "Taal",
+    "report": "Probleem melden",
+    "reportSubject": "Probleem melden",
+    "subscribe": "Meld u aan voor updates",
+    "subscribeShort": "Aanmelden",
+    "subscribeSubject": "Aanmelden voor statusupdates",
+    "sections": "Statuspagina",
+    "overview": "Overzicht",
+    "services": "Diensten",
+    "incidents": "Eerdere incidenten",
+    "help": "Hulp"
+  },
+  "hero": {
+    "eyebrow": "Systeemstatus",
+    "title": "Vivideo-statuspagina",
+    "lead": "Bekijk per Vivideo-dienst of die nu beschikbaar is, wat de uptime en responstijd zijn en op welke dagen er downtime was. Elke dienst wordt om de 5 minuten gecontroleerd van buiten de eigen servers van Vivideo.",
+    "loadingTitle": "Status laden…",
+    "loadingText": "De laatste controleresultaten worden opgehaald."
+  },
+  "facts": {
+    "title": "In één oogopslag",
+    "count": "Gecontroleerde diensten",
+    "up": "Operationele diensten",
+    "uptime": "Gemiddelde uptime",
+    "time": "Gemiddelde responstijd",
+    "interval": "Controle-interval",
+    "intervalValue": "Elke 5 minuten",
+    "since": "Monitoring sinds"
+  },
+  "services": {
+    "eyebrow": "Diensten",
+    "title": "Uptime per dienst",
+    "lead": "Eén balk per dag. Wijs een balk aan of tik erop om de status van die dag te bekijken.",
+    "cardTitle": "Status per dag",
+    "earlier": "Eerdere dagen",
+    "later": "Latere dagen",
+    "loading": "Status laden…",
+    "legend": "Legenda",
+    "legendUp": "Operationeel",
+    "legendDegraded": "Verminderd (minder dan 60 minuten downtime)",
+    "legendDown": "Downtime (60 minuten of meer)",
+    "legendNone": "Geen gegevens",
+    "note": "Uptime en responstijd zijn gemiddelden sinds het begin van de monitoring. De pagina wordt minstens één keer per dag opnieuw opgebouwd en kan daardoor achterlopen op de nieuwste controleresultaten."
+  },
+  "incidents": {
+    "eyebrow": "Geschiedenis",
+    "title": "Eerdere incidenten",
+    "lead": "Alle dagen met geregistreerde downtime per dienst, met de nieuwste eerst."
+  },
+  "help": {
+    "title": "Hulp nodig?",
+    "text": "Als iets niet lijkt te kloppen, staat ons team voor u klaar. Mail onze support en we kijken ernaar.",
+    "report": "Probleem melden",
+    "contact": "Contact met support",
+    "contactSubject": "Hulp met de statuspagina"
+  },
+  "footer": {
+    "rights": "Alle rechten voorbehouden.",
+    "operatedBy": "Vivideo wordt ontwikkeld en beheerd door Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Helpcentrum",
+    "trust": "Trust Center",
+    "privacySite": "Privacy",
+    "brand": "Merk",
+    "community": "Community",
+    "status": "Status",
+    "developers": "Ontwikkelaars",
+    "legalTitle": "Juridisch",
+    "terms": "Gebruiksvoorwaarden",
+    "privacy": "Privacybeleid",
+    "contact": "Contact met support"
+  },
+  "js": {
+    "status": {
+      "up": "Operationeel",
+      "degraded": "Verminderd",
+      "down": "Downtime",
+      "none": "Geen gegevens",
+      "unknown": "Onbekend"
+    },
+    "banner": {
+      "upTitle": "Alles is operationeel",
+      "upText": "Er zijn bij ons geen problemen bekend die onze systemen treffen.",
+      "degradedTitle": "Sommige systemen presteren minder goed",
+      "degradedText": "We zijn op de hoogte van prestatieproblemen bij sommige diensten.",
+      "downTitle": "We ondervinden problemen",
+      "downText": "Sommige Vivideo-diensten zijn momenteel niet beschikbaar.",
+      "unknownTitle": "Statusgegevens niet beschikbaar",
+      "unknownText": "De laatste controleresultaten konden niet worden geladen. Probeer het over een paar minuten opnieuw."
+    },
+    "unavailable": "Niet beschikbaar",
+    "upOfTotal": "{up} van {total}",
+    "updated": "Gegevens bijgewerkt: {time}",
+    "uptime": "<b>{value}</b> uptime",
+    "response": "<b>{value}</b> gem. responstijd",
+    "today": "Vandaag",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} niet beschikbaar",
+    "incidentDown": "Downtime bij {service}",
+    "incidentDegraded": "Verminderde prestaties bij {service}",
+    "incidentAffected": "{duration} hinder",
+    "historyErrorTitle": "Incidentgeschiedenis kon niet worden geladen.",
+    "historyErrorText": "Probeer het over een paar minuten opnieuw.",
+    "noIncidentsTitle": "Geen incidenten gemeld.",
+    "noIncidentsText": "Sinds het begin van de monitoring is bij geen enkele dienst downtime geregistreerd."
+  }
+}

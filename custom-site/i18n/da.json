@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideos statusside",
+    "description": "Aktuel status for alle Vivideo-tjenester: om de er i drift lige nu, deres oppetid og svartid samt alle dage med nedetid.",
+    "siteName": "Vivideos statusside"
+  },
+  "nav": {
+    "skip": "Gå til indhold",
+    "tag": "Status",
+    "language": "Sprog",
+    "report": "Meld et problem",
+    "reportSubject": "Meld et problem",
+    "subscribe": "Abonnér på opdateringer",
+    "subscribeShort": "Abonnér",
+    "subscribeSubject": "Abonnér på statusopdateringer",
+    "sections": "Statusside",
+    "overview": "Overblik",
+    "services": "Tjenester",
+    "incidents": "Tidligere hændelser",
+    "help": "Hjælp"
+  },
+  "hero": {
+    "eyebrow": "Systemstatus",
+    "title": "Vivideos statusside",
+    "lead": "Se, om hver Vivideo-tjeneste er i drift lige nu, dens oppetid og svartid samt alle dage med nedetid. Hver tjeneste kontrolleres hvert 5. minut fra et sted uden for Vivideos egne servere.",
+    "loadingTitle": "Indlæser status…",
+    "loadingText": "Henter de seneste kontrolresultater."
+  },
+  "facts": {
+    "title": "Kort overblik",
+    "count": "Overvågede tjenester",
+    "up": "Tjenester i drift",
+    "uptime": "Gennemsnitlig oppetid",
+    "time": "Gennemsnitlig svartid",
+    "interval": "Kontrolinterval",
+    "intervalValue": "Hvert 5. minut",
+    "since": "Overvåget siden"
+  },
+  "services": {
+    "eyebrow": "Tjenester",
+    "title": "Oppetid pr. tjeneste",
+    "lead": "Én søjle pr. dag. Peg på en søjle, eller tryk på den for at se dagens status.",
+    "cardTitle": "Daglig status",
+    "earlier": "Tidligere dage",
+    "later": "Senere dage",
+    "loading": "Indlæser status…",
+    "legend": "Tegnforklaring",
+    "legendUp": "I drift",
+    "legendDegraded": "Nedsat drift (under 60 minutters nedetid)",
+    "legendDown": "Nedetid (60 minutter eller mere)",
+    "legendNone": "Ingen data",
+    "note": "Oppetid og svartid er gennemsnit siden overvågningens start. Siden genereres på ny mindst én gang om dagen, så de nyeste kontrolresultater er muligvis ikke med."
+  },
+  "incidents": {
+    "eyebrow": "Historik",
+    "title": "Tidligere hændelser",
+    "lead": "Alle tjenester og dage med registreret nedetid, nyeste først."
+  },
+  "help": {
+    "title": "Brug for hjælp?",
+    "text": "Hvis noget ser forkert ud, står vores team klar til at hjælpe. Send en e-mail til support, så ser vi på det.",
+    "report": "Meld et problem",
+    "contact": "Kontakt support",
+    "contactSubject": "Hjælp til statussiden"
+  },
+  "footer": {
+    "rights": "Alle rettigheder forbeholdes.",
+    "operatedBy": "Vivideo udvikles og drives af Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Hjælpecenter",
+    "trust": "Trust Center",
+    "privacySite": "Privatliv",
+    "brand": "Brand",
+    "community": "Fællesskab",
+    "status": "Status",
+    "developers": "Udviklere",
+    "legalTitle": "Juridisk",
+    "terms": "Tjenestevilkår",
+    "privacy": "Privatlivspolitik",
+    "contact": "Kontakt support"
+  },
+  "js": {
+    "status": {
+      "up": "I drift",
+      "degraded": "Nedsat drift",
+      "down": "Nedetid",
+      "none": "Ingen data",
+      "unknown": "Ukendt"
+    },
+    "banner": {
+      "upTitle": "Alle systemer er i drift",
+      "upText": "Vi har ikke kendskab til problemer, der påvirker vores systemer.",
+      "degradedTitle": "Nogle systemer har nedsat drift",
+      "degradedText": "Vi er opmærksomme på problemer med ydeevnen, som påvirker nogle tjenester.",
+      "downTitle": "Vi oplever driftsproblemer",
+      "downText": "Nogle Vivideo-tjenester er ikke tilgængelige i øjeblikket.",
+      "unknownTitle": "Statusdata er ikke tilgængelige",
+      "unknownText": "De seneste kontrolresultater kunne ikke indlæses. Prøv igen om et par minutter."
+    },
+    "unavailable": "Utilgængelig",
+    "upOfTotal": "{up} af {total}",
+    "updated": "Data opdateret: {time}",
+    "uptime": "<b>{value}</b> oppetid",
+    "response": "<b>{value}</b> gns. svartid",
+    "today": "I dag",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Nede i {duration}",
+    "incidentDown": "Nedetid for {service}",
+    "incidentDegraded": "Nedsat ydeevne for {service}",
+    "incidentAffected": "Påvirket i {duration}",
+    "historyErrorTitle": "Hændelseshistorikken kunne ikke indlæses.",
+    "historyErrorText": "Prøv igen om et par minutter.",
+    "noIncidentsTitle": "Ingen hændelser rapporteret.",
+    "noIncidentsText": "Der er ikke registreret nedetid for nogen tjeneste, siden overvågningen begyndte."
+  }
+}

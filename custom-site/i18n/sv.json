@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideos statussida",
+    "description": "Aktuell status för alla Vivideos tjänster: om de är i drift just nu, deras upptid och svarstid samt alla dagar med driftavbrott.",
+    "siteName": "Vivideos statussida"
+  },
+  "nav": {
+    "skip": "Hoppa till innehållet",
+    "tag": "Status",
+    "language": "Språk",
+    "report": "Rapportera ett problem",
+    "reportSubject": "Rapportera ett problem",
+    "subscribe": "Prenumerera på uppdateringar",
+    "subscribeShort": "Prenumerera",
+    "subscribeSubject": "Prenumerera på statusuppdateringar",
+    "sections": "Statussida",
+    "overview": "Översikt",
+    "services": "Tjänster",
+    "incidents": "Tidigare incidenter",
+    "help": "Hjälp"
+  },
+  "hero": {
+    "eyebrow": "Systemstatus",
+    "title": "Vivideos statussida",
+    "lead": "Se om varje Vivideo-tjänst är i drift just nu, dess upptid och svarstid samt alla dagar med driftavbrott. Varje tjänst kontrolleras var 5:e minut från en plats utanför Vivideos egna servrar.",
+    "loadingTitle": "Laddar status…",
+    "loadingText": "Hämtar de senaste kontrollresultaten."
+  },
+  "facts": {
+    "title": "Överblick",
+    "count": "Övervakade tjänster",
+    "up": "Tjänster i drift",
+    "uptime": "Genomsnittlig upptid",
+    "time": "Genomsnittlig svarstid",
+    "interval": "Kontrollintervall",
+    "intervalValue": "Var 5:e minut",
+    "since": "Övervakning sedan"
+  },
+  "services": {
+    "eyebrow": "Tjänster",
+    "title": "Upptid per tjänst",
+    "lead": "En stapel per dag. Peka eller tryck på en stapel för att visa den dagen.",
+    "cardTitle": "Status per dag",
+    "earlier": "Tidigare dagar",
+    "later": "Senare dagar",
+    "loading": "Laddar status…",
+    "legend": "Teckenförklaring",
+    "legendUp": "I drift",
+    "legendDegraded": "Nedsatt drift (avbrott under 60 minuter)",
+    "legendDown": "Driftavbrott (60 minuter eller mer)",
+    "legendNone": "Inga data",
+    "note": "Upptid och svarstid är genomsnitt sedan övervakningen började. Sidan genereras om minst en gång om dagen och visar därför inte alltid de allra senaste kontrollresultaten."
+  },
+  "incidents": {
+    "eyebrow": "Historik",
+    "title": "Tidigare incidenter",
+    "lead": "Alla tjänster och dagar med registrerade driftavbrott, de senaste först."
+  },
+  "help": {
+    "title": "Behövs hjälp?",
+    "text": "Om något verkar fel finns vårt team här för att hjälpa till. Mejla supporten så undersöker vi saken.",
+    "report": "Rapportera ett problem",
+    "contact": "Kontakta supporten",
+    "contactSubject": "Hjälp med statussidan"
+  },
+  "footer": {
+    "rights": "Alla rättigheter förbehållna.",
+    "operatedBy": "Vivideo utvecklas och drivs av Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Hjälpcenter",
+    "trust": "Förtroendecenter",
+    "privacySite": "Integritet",
+    "brand": "Varumärke",
+    "community": "Gemenskap",
+    "status": "Status",
+    "developers": "Utvecklare",
+    "legalTitle": "Juridik",
+    "terms": "Användarvillkor",
+    "privacy": "Integritetspolicy",
+    "contact": "Kontakta supporten"
+  },
+  "js": {
+    "status": {
+      "up": "I drift",
+      "degraded": "Nedsatt drift",
+      "down": "Driftavbrott",
+      "none": "Inga data",
+      "unknown": "Okänd"
+    },
+    "banner": {
+      "upTitle": "Alla system är i full drift",
+      "upText": "Vi känner inte till några problem som påverkar våra system.",
+      "degradedTitle": "Vissa system har nedsatt prestanda",
+      "degradedText": "Vi känner till prestandaproblem som påverkar vissa tjänster.",
+      "downTitle": "Vi har driftproblem",
+      "downText": "Vissa Vivideo-tjänster är för närvarande otillgängliga.",
+      "unknownTitle": "Statusdata är inte tillgängliga",
+      "unknownText": "De senaste kontrollresultaten kunde inte laddas. Försök igen om några minuter."
+    },
+    "unavailable": "Otillgänglig",
+    "upOfTotal": "{up} av {total}",
+    "updated": "Data uppdaterade: {time}",
+    "uptime": "<b>{value}</b> upptid",
+    "response": "<b>{value}</b> genomsnittlig svarstid",
+    "today": "I dag",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Driftavbrott i {duration}",
+    "incidentDown": "Driftavbrott i {service}",
+    "incidentDegraded": "Nedsatt prestanda i {service}",
+    "incidentAffected": "Påverkad i {duration}",
+    "historyErrorTitle": "Incidenthistoriken kunde inte laddas.",
+    "historyErrorText": "Försök igen om några minuter.",
+    "noIncidentsTitle": "Inga rapporterade incidenter.",
+    "noIncidentsText": "Inga driftavbrott har registrerats för någon tjänst sedan övervakningen började."
+  }
+}

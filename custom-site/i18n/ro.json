@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Pagina de stare Vivideo",
+    "description": "Starea în timp real a fiecărui serviciu Vivideo: dacă funcționează acum, disponibilitatea și timpul de răspuns, precum și toate zilele cu întreruperi.",
+    "siteName": "Pagina de stare Vivideo"
+  },
+  "nav": {
+    "skip": "Treceți la conținut",
+    "tag": "Stare",
+    "language": "Limbă",
+    "report": "Raportați o problemă",
+    "reportSubject": "Raportarea unei probleme",
+    "subscribe": "Abonați-vă la actualizări",
+    "subscribeShort": "Abonați-vă",
+    "subscribeSubject": "Abonare la actualizări de stare",
+    "sections": "Pagina de stare",
+    "overview": "Prezentare generală",
+    "services": "Servicii",
+    "incidents": "Incidente anterioare",
+    "help": "Ajutor"
+  },
+  "hero": {
+    "eyebrow": "Starea sistemului",
+    "title": "Pagina de stare Vivideo",
+    "lead": "Vedeți dacă fiecare serviciu Vivideo funcționează acum, disponibilitatea și timpul său de răspuns, precum și toate zilele cu întreruperi. Fiecare serviciu este verificat la fiecare 5 minute din afara serverelor proprii Vivideo.",
+    "loadingTitle": "Se încarcă starea…",
+    "loadingText": "Se preiau rezultatele ultimelor verificări."
+  },
+  "facts": {
+    "title": "Pe scurt",
+    "count": "Servicii monitorizate",
+    "up": "Servicii operaționale",
+    "uptime": "Disponibilitate medie",
+    "time": "Timp mediu de răspuns",
+    "interval": "Interval de verificare",
+    "intervalValue": "La fiecare 5 minute",
+    "since": "Monitorizare din"
+  },
+  "services": {
+    "eyebrow": "Servicii",
+    "title": "Disponibilitate pe serviciu",
+    "lead": "O bară pe zi. Treceți cu cursorul peste o bară sau atingeți-o pentru a vedea starea din ziua respectivă.",
+    "cardTitle": "Stare zilnică",
+    "earlier": "Zile anterioare",
+    "later": "Zile ulterioare",
+    "loading": "Se încarcă starea…",
+    "legend": "Legendă",
+    "legendUp": "Operațional",
+    "legendDegraded": "Degradat (întrerupere sub 60 de minute)",
+    "legendDown": "Întrerupere (60 de minute sau mai mult)",
+    "legendNone": "Fără date",
+    "note": "Disponibilitatea și timpul de răspuns sunt medii calculate de la începutul monitorizării. Pagina se regenerează cel puțin o dată pe zi, așa că este posibil să nu reflecte cele mai recente verificări."
+  },
+  "incidents": {
+    "eyebrow": "Istoric",
+    "title": "Incidente anterioare",
+    "lead": "Toate zilele în care s-au înregistrat întreruperi, cu serviciile afectate, începând cu cele mai recente."
+  },
+  "help": {
+    "title": "Aveți nevoie de ajutor?",
+    "text": "Dacă ceva nu pare în regulă, echipa noastră vă stă la dispoziție. Scrieți echipei de asistență și vom verifica.",
+    "report": "Raportați o problemă",
+    "contact": "Contactați asistența",
+    "contactSubject": "Ajutor pentru pagina de stare"
+  },
+  "footer": {
+    "rights": "Toate drepturile rezervate.",
+    "operatedBy": "Vivideo este dezvoltat și operat de Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Centrul de ajutor",
+    "trust": "Centrul de încredere",
+    "privacySite": "Confidențialitate",
+    "brand": "Marcă",
+    "community": "Comunitate",
+    "status": "Stare",
+    "developers": "Dezvoltatori",
+    "legalTitle": "Informații juridice",
+    "terms": "Condiții de utilizare",
+    "privacy": "Politica de confidențialitate",
+    "contact": "Contactați asistența"
+  },
+  "js": {
+    "status": {
+      "up": "Operațional",
+      "degraded": "Degradat",
+      "down": "Întrerupere",
+      "none": "Fără date",
+      "unknown": "Necunoscut"
+    },
+    "banner": {
+      "upTitle": "Toate sistemele sunt operaționale",
+      "upText": "Nu avem cunoștință de probleme care să afecteze sistemele noastre.",
+      "degradedTitle": "Unele sisteme funcționează cu performanțe reduse",
+      "degradedText": "Avem cunoștință de probleme de performanță care afectează unele servicii.",
+      "downTitle": "Întâmpinăm probleme",
+      "downText": "Unele servicii Vivideo sunt momentan indisponibile.",
+      "unknownTitle": "Datele de stare sunt indisponibile",
+      "unknownText": "Rezultatele ultimelor verificări nu au putut fi încărcate. Încercați din nou peste câteva minute."
+    },
+    "unavailable": "Indisponibil",
+    "upOfTotal": "{up} din {total}",
+    "updated": "Date actualizate: {time}",
+    "uptime": "<b>{value}</b> disponibilitate",
+    "response": "<b>{value}</b> timp mediu de răspuns",
+    "today": "Astăzi",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Întrerupere: {duration}",
+    "incidentDown": "Întrerupere la {service}",
+    "incidentDegraded": "Performanță redusă la {service}",
+    "incidentAffected": "Durata impactului: {duration}",
+    "historyErrorTitle": "Istoricul incidentelor nu a putut fi încărcat.",
+    "historyErrorText": "Încercați din nou peste câteva minute.",
+    "noIncidentsTitle": "Niciun incident raportat.",
+    "noIncidentsText": "Nu s-a înregistrat nicio întrerupere la niciun serviciu de la începutul monitorizării."
+  }
+}

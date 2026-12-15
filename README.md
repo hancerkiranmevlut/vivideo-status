@@ -34,6 +34,19 @@ With [Upptime](https://upptime.js.org), you can get your own unlimited and free 
   - Issues are closed automatically when the site comes back up
 - GitHub Pages is used for the status website at [status.vivideo.ai](https://status.vivideo.ai)
 
+## Status page in 30 languages
+
+The site is the static `custom-site/` folder, published as it is (no build step in CI). Its pages are generated:
+English at `custom-site/index.html`, the 29 other languages at `custom-site/<locale>/index.html`
+(status.vivideo.ai/de/, /ja/, /ar/ ...), all from `site-src/index.template.html` and `custom-site/i18n/<locale>.json`.
+Never edit the generated `index.html` files by hand.
+
+- Change the text or layout: edit `site-src/index.template.html` and/or `custom-site/i18n/en.json`.
+- `python3 scripts/translate.py` translates new or changed English strings into the 29 locales (OpenAI; key from
+  `OPENAI_API_KEY` or the landing page's translation script). `--force` retranslates everything, `--only de,tr` some locales.
+- `python3 scripts/build-locales.py` writes the 30 pages, `sitemap.xml` and the language list in `llms.txt`
+  (`--check` only validates the JSON). Commit what it wrote.
+
 Powered by [Upptime](https://upptime.js.org). _Upptime is not affiliated to or endorsed by GitHub._
 
 ## 📄 License

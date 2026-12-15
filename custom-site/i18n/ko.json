@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo 상태 페이지",
+    "description": "모든 Vivideo 서비스의 실시간 상태를 확인할 수 있습니다. 현재 가동 여부, 가동률, 응답 시간, 중단이 발생한 모든 날짜를 표시합니다.",
+    "siteName": "Vivideo 상태 페이지"
+  },
+  "nav": {
+    "skip": "본문으로 건너뛰기",
+    "tag": "상태",
+    "language": "언어",
+    "report": "문제 신고",
+    "reportSubject": "문제 신고",
+    "subscribe": "업데이트 구독",
+    "subscribeShort": "구독",
+    "subscribeSubject": "상태 업데이트 구독",
+    "sections": "상태 페이지",
+    "overview": "개요",
+    "services": "서비스",
+    "incidents": "과거 장애",
+    "help": "도움말"
+  },
+  "hero": {
+    "eyebrow": "시스템 상태",
+    "title": "Vivideo 상태 페이지",
+    "lead": "Vivideo 서비스별 현재 가동 여부, 가동률, 응답 시간, 중단이 발생한 모든 날짜를 표시합니다. 각 서비스는 Vivideo 자체 서버 외부에서 5분마다 점검합니다.",
+    "loadingTitle": "상태를 불러오는 중…",
+    "loadingText": "최신 점검 결과를 가져오는 중입니다."
+  },
+  "facts": {
+    "title": "한눈에 보기",
+    "count": "모니터링 중인 서비스",
+    "up": "정상 가동 중인 서비스",
+    "uptime": "평균 가동률",
+    "time": "평균 응답 시간",
+    "interval": "점검 주기",
+    "intervalValue": "5분마다",
+    "since": "모니터링 시작일"
+  },
+  "services": {
+    "eyebrow": "서비스",
+    "title": "서비스별 가동률",
+    "lead": "막대 하나는 하루를 나타냅니다. 막대에 마우스 포인터를 올리거나 화면에서 탭하면 해당 날짜의 상태를 볼 수 있습니다.",
+    "cardTitle": "일별 상태",
+    "earlier": "이전 날짜",
+    "later": "이후 날짜",
+    "loading": "상태를 불러오는 중…",
+    "legend": "범례",
+    "legendUp": "정상",
+    "legendDegraded": "성능 저하 (중단 60분 미만)",
+    "legendDown": "중단 (60분 이상)",
+    "legendNone": "데이터 없음",
+    "note": "가동률과 응답 시간은 모니터링을 시작한 이후의 평균값입니다. 이 페이지는 하루에 한 번 이상 다시 생성되므로 최신 점검 결과가 아직 반영되지 않았을 수 있습니다."
+  },
+  "incidents": {
+    "eyebrow": "이력",
+    "title": "과거 장애",
+    "lead": "중단이 기록된 모든 서비스와 날짜를 최신순으로 표시합니다."
+  },
+  "help": {
+    "title": "도움이 필요하신가요?",
+    "text": "문제가 있는 것 같다면 지원팀에 이메일을 보내 주세요. 확인해 드리겠습니다.",
+    "report": "문제 신고",
+    "contact": "지원팀 문의",
+    "contactSubject": "상태 페이지 관련 문의"
+  },
+  "footer": {
+    "rights": "모든 권리 보유.",
+    "operatedBy": "Vivideo는 Vazo, Inc.에서 개발하고 운영합니다.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "고객센터",
+    "trust": "신뢰 센터",
+    "privacySite": "개인정보 보호",
+    "brand": "브랜드",
+    "community": "커뮤니티",
+    "status": "상태",
+    "developers": "개발자",
+    "legalTitle": "법률",
+    "terms": "서비스 이용약관",
+    "privacy": "개인정보 처리방침",
+    "contact": "지원팀에 문의"
+  },
+  "js": {
+    "status": {
+      "up": "정상",
+      "degraded": "성능 저하",
+      "down": "중단",
+      "none": "데이터 없음",
+      "unknown": "알 수 없음"
+    },
+    "banner": {
+      "upTitle": "모든 시스템이 정상 가동 중입니다",
+      "upText": "현재 파악된 문제 중 시스템에 영향을 주는 문제는 없습니다.",
+      "degradedTitle": "일부 시스템의 성능이 저하되었습니다",
+      "degradedText": "일부 서비스에 영향을 주는 성능 문제를 파악하고 있습니다.",
+      "downTitle": "문제가 발생했습니다",
+      "downText": "현재 일부 Vivideo 서비스를 이용할 수 없습니다.",
+      "unknownTitle": "상태 데이터를 확인할 수 없습니다",
+      "unknownText": "최신 점검 결과를 불러오지 못했습니다. 몇 분 후 다시 시도해 주세요."
+    },
+    "unavailable": "이용 불가",
+    "upOfTotal": "{total}개 중 {up}개",
+    "updated": "데이터 업데이트: {time}",
+    "uptime": "가동률 <b>{value}</b>",
+    "response": "평균 응답 시간 <b>{value}</b>",
+    "today": "오늘",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} 동안 중단",
+    "incidentDown": "{service} 중단",
+    "incidentDegraded": "{service} 성능 저하",
+    "incidentAffected": "영향 지속 시간: {duration}",
+    "historyErrorTitle": "장애 이력을 불러오지 못했습니다.",
+    "historyErrorText": "몇 분 후 다시 시도해 주세요.",
+    "noIncidentsTitle": "보고된 장애가 없습니다.",
+    "noIncidentsText": "모니터링을 시작한 이후 어떤 서비스에서도 중단이 기록되지 않았습니다."
+  }
+}

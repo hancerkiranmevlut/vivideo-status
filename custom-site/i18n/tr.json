@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo Durum Sayfası",
+    "description": "Tüm Vivideo hizmetlerinin anlık durumu, çalışma süresi oranı, yanıt süresi ve kesinti yaşanan tüm günler.",
+    "siteName": "Vivideo Durum Sayfası"
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "tag": "Durum",
+    "language": "Dil",
+    "report": "Sorun bildirin",
+    "reportSubject": "Sorun bildirimi",
+    "subscribe": "Güncellemelere abone olun",
+    "subscribeShort": "Abone olun",
+    "subscribeSubject": "Durum güncellemelerine abonelik",
+    "sections": "Durum sayfası",
+    "overview": "Genel bakış",
+    "services": "Hizmetler",
+    "incidents": "Geçmiş olaylar",
+    "help": "Yardım"
+  },
+  "hero": {
+    "eyebrow": "Sistem durumu",
+    "title": "Vivideo Durum Sayfası",
+    "lead": "Her Vivideo hizmetinin şu anda çalışıp çalışmadığını, çalışma süresi oranını, yanıt süresini ve kesinti yaşanan tüm günleri görün. Her hizmet 5 dakikada bir Vivideo’nun kendi sunucuları dışından kontrol edilir.",
+    "loadingTitle": "Durum yükleniyor…",
+    "loadingText": "Son kontrol sonuçları alınıyor."
+  },
+  "facts": {
+    "title": "Bir bakışta",
+    "count": "İzlenen hizmetler",
+    "up": "Çalışan hizmetler",
+    "uptime": "Ortalama çalışma süresi oranı",
+    "time": "Ortalama yanıt süresi",
+    "interval": "Kontrol aralığı",
+    "intervalValue": "5 dakikada bir",
+    "since": "İzleme başlangıcı"
+  },
+  "services": {
+    "eyebrow": "Hizmetler",
+    "title": "Hizmete göre çalışma süresi oranı",
+    "lead": "Her çubuk bir günü gösterir. O günün durumunu görmek için çubuğun üzerine gelin veya çubuğa dokunun.",
+    "cardTitle": "Günlük durum",
+    "earlier": "Önceki günler",
+    "later": "Sonraki günler",
+    "loading": "Durum yükleniyor…",
+    "legend": "Durum göstergeleri",
+    "legendUp": "Çalışıyor",
+    "legendDegraded": "Performans düşük (60 dakikadan kısa kesinti)",
+    "legendDown": "Kesinti (60 dakika veya daha uzun)",
+    "legendNone": "Veri yok",
+    "note": "Çalışma süresi oranı ve yanıt süresi, izlemenin başlangıcından bu yana alınan ortalamalardır. Sayfa günde en az bir kez yeniden oluşturulur; bu nedenle en son kontrol sonuçlarını henüz yansıtmayabilir."
+  },
+  "incidents": {
+    "eyebrow": "Geçmiş",
+    "title": "Geçmiş olaylar",
+    "lead": "Kesinti kaydedilen tüm hizmetler ve günler, en yeniden en eskiye sıralanır."
+  },
+  "help": {
+    "title": "Yardıma mı ihtiyacınız var?",
+    "text": "Bir sorun olduğunu düşünüyorsanız ekibimiz yardımcı olabilir. Destek ekibine e-posta gönderin, konuyu inceleyelim.",
+    "report": "Sorun bildirin",
+    "contact": "Destekle iletişime geçin",
+    "contactSubject": "Durum sayfasıyla ilgili yardım"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "operatedBy": "Vivideo’yu Vazo, Inc. geliştirir ve işletir.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Yardım Merkezi",
+    "trust": "Güven Merkezi",
+    "privacySite": "Gizlilik",
+    "brand": "Marka",
+    "community": "Topluluk",
+    "status": "Durum",
+    "developers": "Geliştiriciler",
+    "legalTitle": "Yasal bilgiler",
+    "terms": "Hizmet Şartları",
+    "privacy": "Gizlilik Politikası",
+    "contact": "Destekle iletişime geçin"
+  },
+  "js": {
+    "status": {
+      "up": "Çalışıyor",
+      "degraded": "Performans düşük",
+      "down": "Kesinti",
+      "none": "Veri yok",
+      "unknown": "Bilinmiyor"
+    },
+    "banner": {
+      "upTitle": "Tüm sistemler çalışıyor",
+      "upText": "Sistemlerimizi etkileyen bilinen bir sorun yok.",
+      "degradedTitle": "Bazı sistemlerde performans düşük",
+      "degradedText": "Bazı hizmetleri etkileyen performans sorunlarından haberdarız.",
+      "downTitle": "Sorun yaşıyoruz",
+      "downText": "Bazı Vivideo hizmetleri şu anda kullanılamıyor.",
+      "unknownTitle": "Durum verilerine erişilemiyor",
+      "unknownText": "Son kontrol sonuçları yüklenemedi. Birkaç dakika sonra tekrar deneyin."
+    },
+    "unavailable": "Kullanılamıyor",
+    "upOfTotal": "{up} / {total}",
+    "updated": "Veri güncellemesi: {time}",
+    "uptime": "Çalışma süresi oranı: <b>{value}</b>",
+    "response": "Ort. yanıt süresi: <b>{value}</b>",
+    "today": "Bugün",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} kesinti",
+    "incidentDown": "{service} hizmetinde kesinti",
+    "incidentDegraded": "{service} hizmetinde performans düşüşü",
+    "incidentAffected": "{duration} boyunca etkilendi",
+    "historyErrorTitle": "Olay geçmişi yüklenemedi.",
+    "historyErrorText": "Birkaç dakika sonra tekrar deneyin.",
+    "noIncidentsTitle": "Olay bildirilmedi.",
+    "noIncidentsText": "İzleme başladığından beri hiçbir hizmette kesinti kaydedilmedi."
+  }
+}

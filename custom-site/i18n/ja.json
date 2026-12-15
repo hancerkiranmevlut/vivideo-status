@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo ステータスページ",
+    "description": "Vivideo の全サービスの最新ステータスです。現在の稼働状況、稼働率、応答時間、停止が発生したすべての日を確認できます。",
+    "siteName": "Vivideo ステータスページ"
+  },
+  "nav": {
+    "skip": "本文へ移動",
+    "tag": "ステータス",
+    "language": "言語",
+    "report": "問題を報告",
+    "reportSubject": "問題の報告",
+    "subscribe": "更新通知を購読",
+    "subscribeShort": "購読",
+    "subscribeSubject": "ステータス更新通知の購読",
+    "sections": "ステータスページ",
+    "overview": "概要",
+    "services": "サービス",
+    "incidents": "過去の障害",
+    "help": "ヘルプ"
+  },
+  "hero": {
+    "eyebrow": "システム稼働状況",
+    "title": "Vivideo ステータスページ",
+    "lead": "Vivideo の各サービスの現在の稼働状況、稼働率、応答時間、停止が発生したすべての日を確認できます。各サービスは Vivideo のサーバーの外部から5分ごとに確認しています。",
+    "loadingTitle": "ステータスを読み込み中…",
+    "loadingText": "最新の確認結果を取得しています。"
+  },
+  "facts": {
+    "title": "概要",
+    "count": "監視対象サービス数",
+    "up": "正常稼働中のサービス数",
+    "uptime": "平均稼働率",
+    "time": "平均応答時間",
+    "interval": "確認間隔",
+    "intervalValue": "5分ごと",
+    "since": "監視開始日"
+  },
+  "services": {
+    "eyebrow": "サービス",
+    "title": "サービス別の稼働率",
+    "lead": "棒1本が1日分です。棒にカーソルを合わせるかタップすると、その日の状況を確認できます。",
+    "cardTitle": "日別ステータス",
+    "earlier": "前の日付",
+    "later": "後の日付",
+    "loading": "ステータスを読み込み中…",
+    "legend": "凡例",
+    "legendUp": "正常稼働",
+    "legendDegraded": "性能低下（停止60分未満）",
+    "legendDown": "停止（60分以上）",
+    "legendNone": "データなし",
+    "note": "稼働率と応答時間は、監視開始時からの平均値です。このページは1日に少なくとも1回再生成されるため、最新の確認結果がまだ反映されていない場合があります。"
+  },
+  "incidents": {
+    "eyebrow": "履歴",
+    "title": "過去の障害",
+    "lead": "停止が記録されたすべてのサービスと日付を、新しい順に表示します。"
+  },
+  "help": {
+    "title": "お困りですか？",
+    "text": "問題と思われる点がございましたら、サポートまでメールでご連絡ください。担当チームが確認します。",
+    "report": "問題を報告",
+    "contact": "サポートに問い合わせ",
+    "contactSubject": "ステータスページに関するお問い合わせ"
+  },
+  "footer": {
+    "rights": "無断転載・複製を禁じます。",
+    "operatedBy": "Vivideo は Vazo, Inc. が開発・運営しています。",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "ヘルプセンター",
+    "trust": "トラストセンター",
+    "privacySite": "プライバシー",
+    "brand": "ブランド",
+    "community": "コミュニティ",
+    "status": "稼働状況",
+    "developers": "開発者向け",
+    "legalTitle": "法務",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "contact": "サポートに問い合わせる"
+  },
+  "js": {
+    "status": {
+      "up": "正常稼働",
+      "degraded": "性能低下",
+      "down": "停止",
+      "none": "データなし",
+      "unknown": "不明"
+    },
+    "banner": {
+      "upTitle": "すべてのシステムが正常に稼働しています",
+      "upText": "システムに影響する問題は把握していません。",
+      "degradedTitle": "一部のシステムで性能が低下しています",
+      "degradedText": "一部のサービスに影響する性能上の問題を把握しています。",
+      "downTitle": "問題が発生しています",
+      "downText": "現在、一部の Vivideo サービスをご利用いただけません。",
+      "unknownTitle": "ステータスデータを取得できません",
+      "unknownText": "最新の確認結果を読み込めませんでした。数分後にもう一度お試しください。"
+    },
+    "unavailable": "利用不可",
+    "upOfTotal": "{total}件中{up}件",
+    "updated": "データ更新：{time}",
+    "uptime": "稼働率 <b>{value}</b>",
+    "response": "平均応答時間 <b>{value}</b>",
+    "today": "今日",
+    "stripLabel": "{service}、{days}（{range}）：{counts}",
+    "stripCount": "{status}：{count}",
+    "tipDown": "{duration}の停止",
+    "incidentDown": "{service}の停止",
+    "incidentDegraded": "{service}の性能低下",
+    "incidentAffected": "影響時間：{duration}",
+    "historyErrorTitle": "障害履歴を読み込めませんでした。",
+    "historyErrorText": "数分後にもう一度お試しください。",
+    "noIncidentsTitle": "障害の報告はありません。",
+    "noIncidentsText": "監視開始以来、どのサービスでも停止は記録されていません。"
+  }
+}
