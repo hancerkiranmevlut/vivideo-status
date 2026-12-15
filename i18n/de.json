@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo-Statusseite",
+    "description": "Live-Status aller Vivideo-Dienste: aktuelle Betriebsbereitschaft, Verfügbarkeit, Antwortzeit und alle Tage mit Ausfällen.",
+    "siteName": "Vivideo-Statusseite"
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "tag": "Status",
+    "language": "Sprache",
+    "report": "Problem melden",
+    "reportSubject": "Problem melden",
+    "subscribe": "Updates abonnieren",
+    "subscribeShort": "Abonnieren",
+    "subscribeSubject": "Statusupdates abonnieren",
+    "sections": "Statusseite",
+    "overview": "Übersicht",
+    "services": "Dienste",
+    "incidents": "Vergangene Störungen",
+    "help": "Hilfe"
+  },
+  "hero": {
+    "eyebrow": "Systemstatus",
+    "title": "Vivideo-Statusseite",
+    "lead": "Hier sehen Sie für jeden Vivideo-Dienst, ob er gerade in Betrieb ist, seine Verfügbarkeit und Antwortzeit sowie alle Tage mit Ausfällen. Jeder Dienst wird alle 5 Minuten von außerhalb der Vivideo-eigenen Server geprüft.",
+    "loadingTitle": "Status wird geladen …",
+    "loadingText": "Die neuesten Prüfergebnisse werden abgerufen."
+  },
+  "facts": {
+    "title": "Auf einen Blick",
+    "count": "Überwachte Dienste",
+    "up": "Dienste in Betrieb",
+    "uptime": "Durchschnittliche Verfügbarkeit",
+    "time": "Durchschnittliche Antwortzeit",
+    "interval": "Prüfintervall",
+    "intervalValue": "Alle 5 Minuten",
+    "since": "Überwachung seit"
+  },
+  "services": {
+    "eyebrow": "Dienste",
+    "title": "Verfügbarkeit je Dienst",
+    "lead": "Ein Balken pro Tag. Zeigen Sie auf einen Balken oder tippen Sie darauf, um den jeweiligen Tag anzuzeigen.",
+    "cardTitle": "Tagesstatus",
+    "earlier": "Frühere Tage",
+    "later": "Spätere Tage",
+    "loading": "Status wird geladen …",
+    "legend": "Legende",
+    "legendUp": "In Betrieb",
+    "legendDegraded": "Beeinträchtigt (weniger als 60 Minuten Ausfall)",
+    "legendDown": "Ausfall (60 Minuten oder länger)",
+    "legendNone": "Keine Daten",
+    "note": "Verfügbarkeit und Antwortzeit sind Durchschnittswerte seit Beginn der Überwachung. Die Seite wird mindestens einmal täglich neu erstellt und zeigt daher möglicherweise noch nicht die neuesten Prüfergebnisse."
+  },
+  "incidents": {
+    "eyebrow": "Verlauf",
+    "title": "Vergangene Störungen",
+    "lead": "Alle Dienste und Tage mit erfassten Ausfällen, die neuesten zuerst."
+  },
+  "help": {
+    "title": "Benötigen Sie Hilfe?",
+    "text": "Wenn etwas nicht stimmt, hilft Ihnen unser Team. Schreiben Sie dem Support, und wir prüfen das.",
+    "report": "Problem melden",
+    "contact": "Support kontaktieren",
+    "contactSubject": "Hilfe zur Statusseite"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "operatedBy": "Vivideo wird von Vazo, Inc. entwickelt und betrieben.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Hilfe",
+    "trust": "Trust Center",
+    "privacySite": "Datenschutz",
+    "brand": "Marke",
+    "community": "Community",
+    "status": "Status",
+    "developers": "Für Entwickler",
+    "legalTitle": "Rechtliches",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutzerklärung",
+    "contact": "Support kontaktieren"
+  },
+  "js": {
+    "status": {
+      "up": "In Betrieb",
+      "degraded": "Beeinträchtigt",
+      "down": "Ausfall",
+      "none": "Keine Daten",
+      "unknown": "Unbekannt"
+    },
+    "banner": {
+      "upTitle": "Alle Systeme in Betrieb",
+      "upText": "Uns sind keine Probleme bekannt, die unsere Systeme beeinträchtigen.",
+      "degradedTitle": "Einige Systeme sind beeinträchtigt",
+      "degradedText": "Uns sind Leistungsprobleme bei einigen Diensten bekannt.",
+      "downTitle": "Derzeit liegen Störungen vor",
+      "downText": "Einige Vivideo-Dienste sind derzeit nicht verfügbar.",
+      "unknownTitle": "Statusdaten nicht verfügbar",
+      "unknownText": "Die neuesten Prüfergebnisse konnten nicht geladen werden. Versuchen Sie es in ein paar Minuten erneut."
+    },
+    "unavailable": "Nicht verfügbar",
+    "upOfTotal": "{up} von {total}",
+    "updated": "Daten aktualisiert: {time}",
+    "uptime": "<b>{value}</b> Verfügbarkeit",
+    "response": "<b>{value}</b> durchschn. Antwortzeit",
+    "today": "Heute",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} Ausfall",
+    "incidentDown": "Ausfall bei {service}",
+    "incidentDegraded": "Beeinträchtigte Leistung bei {service}",
+    "incidentAffected": "{duration} betroffen",
+    "historyErrorTitle": "Der Störungsverlauf konnte nicht geladen werden.",
+    "historyErrorText": "Versuchen Sie es in ein paar Minuten erneut.",
+    "noIncidentsTitle": "Keine Störungen gemeldet.",
+    "noIncidentsText": "Seit Beginn der Überwachung wurde bei keinem Dienst ein Ausfall erfasst."
+  }
+}

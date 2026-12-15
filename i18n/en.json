@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo Status",
+    "description": "Live status of every Vivideo service: whether it is up right now, its uptime and response time, and every day with downtime.",
+    "siteName": "Vivideo Status"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "tag": "Status",
+    "language": "Language",
+    "report": "Report a problem",
+    "reportSubject": "Report a problem",
+    "subscribe": "Subscribe to updates",
+    "subscribeShort": "Subscribe",
+    "subscribeSubject": "Subscribe to status updates",
+    "sections": "Status page",
+    "overview": "Overview",
+    "services": "Services",
+    "incidents": "Past incidents",
+    "help": "Help"
+  },
+  "hero": {
+    "eyebrow": "System status",
+    "title": "Vivideo Status",
+    "lead": "Whether each Vivideo service is up right now, its uptime and response time, and every day with downtime. Each service is checked every 5 minutes from outside Vivideo’s own servers.",
+    "loadingTitle": "Loading status…",
+    "loadingText": "Fetching the latest checks."
+  },
+  "facts": {
+    "title": "At a glance",
+    "count": "Services monitored",
+    "up": "Services operational",
+    "uptime": "Average uptime",
+    "time": "Average response time",
+    "interval": "Check interval",
+    "intervalValue": "Every 5 minutes",
+    "since": "Monitoring since"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Uptime by service",
+    "lead": "One bar per day. Point at a bar, or tap it, to see that day.",
+    "cardTitle": "Daily status",
+    "earlier": "Earlier days",
+    "later": "Later days",
+    "loading": "Loading status…",
+    "legend": "Legend",
+    "legendUp": "Operational",
+    "legendDegraded": "Degraded (under 60 minutes down)",
+    "legendDown": "Downtime (60 minutes or more)",
+    "legendNone": "No data",
+    "note": "Uptime and response time are averages since monitoring began. The page is rebuilt at least once a day, so it can lag behind the newest checks."
+  },
+  "incidents": {
+    "eyebrow": "History",
+    "title": "Past incidents",
+    "lead": "Every service and day with recorded downtime, newest first."
+  },
+  "help": {
+    "title": "Need help?",
+    "text": "If something looks off, our team is here. Email support and we’ll take a look.",
+    "report": "Report a problem",
+    "contact": "Contact support",
+    "contactSubject": "Status page help"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "operatedBy": "Vivideo is built and run by Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Help Center",
+    "trust": "Trust Center",
+    "privacySite": "Privacy",
+    "brand": "Brand",
+    "community": "Community",
+    "status": "Status",
+    "developers": "Developers",
+    "legalTitle": "Legal",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact support"
+  },
+  "js": {
+    "status": {
+      "up": "Operational",
+      "degraded": "Degraded",
+      "down": "Downtime",
+      "none": "No data",
+      "unknown": "Unknown"
+    },
+    "banner": {
+      "upTitle": "We’re fully operational",
+      "upText": "We’re not aware of any issues affecting our systems.",
+      "degradedTitle": "Some systems are degraded",
+      "degradedText": "We are aware of performance issues affecting some services.",
+      "downTitle": "We are experiencing issues",
+      "downText": "Some Vivideo services are currently unavailable.",
+      "unknownTitle": "Status data is unavailable",
+      "unknownText": "The latest checks could not be loaded. Try again in a few minutes."
+    },
+    "unavailable": "Unavailable",
+    "upOfTotal": "{up} of {total}",
+    "updated": "Data updated: {time}",
+    "uptime": "<b>{value}</b> uptime",
+    "response": "<b>{value}</b> avg. response",
+    "today": "Today",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "{duration} down",
+    "incidentDown": "Downtime on {service}",
+    "incidentDegraded": "Degraded performance on {service}",
+    "incidentAffected": "{duration} affected",
+    "historyErrorTitle": "Incident history could not be loaded.",
+    "historyErrorText": "Try again in a few minutes.",
+    "noIncidentsTitle": "No incidents reported.",
+    "noIncidentsText": "No downtime has been recorded on any service since monitoring began."
+  }
+}

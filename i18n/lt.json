@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideo būsenos puslapis",
+    "description": "Naujausia visų Vivideo paslaugų būsena: ar jos šiuo metu veikia, jų veikimo laikas, atsako laikas ir visos dienos, kai jos neveikė.",
+    "siteName": "Vivideo būsenos puslapis"
+  },
+  "nav": {
+    "skip": "Pereiti prie turinio",
+    "tag": "Būsena",
+    "language": "Kalba",
+    "report": "Pranešti apie problemą",
+    "reportSubject": "Pranešimas apie problemą",
+    "subscribe": "Prenumeruoti naujienas",
+    "subscribeShort": "Prenumeruoti",
+    "subscribeSubject": "Būsenos naujienų prenumerata",
+    "sections": "Būsenos puslapis",
+    "overview": "Apžvalga",
+    "services": "Paslaugos",
+    "incidents": "Ankstesni incidentai",
+    "help": "Pagalba"
+  },
+  "hero": {
+    "eyebrow": "Sistemos būsena",
+    "title": "Vivideo būsenos puslapis",
+    "lead": "Čia matysite, ar kiekviena Vivideo paslauga šiuo metu veikia, jos veikimo ir atsako laiką bei visas dienas, kai ji neveikė. Kiekviena paslauga tikrinama kas 5 minutes iš išorės, ne iš Vivideo serverių.",
+    "loadingTitle": "Įkeliama būsena…",
+    "loadingText": "Gaunami naujausių patikrų duomenys."
+  },
+  "facts": {
+    "title": "Trumpai",
+    "count": "Stebimos paslaugos",
+    "up": "Veikiančios paslaugos",
+    "uptime": "Vidutinis veikimo laikas",
+    "time": "Vidutinis atsako laikas",
+    "interval": "Patikrų intervalas",
+    "intervalValue": "Kas 5 minutes",
+    "since": "Stebima nuo"
+  },
+  "services": {
+    "eyebrow": "Paslaugos",
+    "title": "Paslaugų veikimo laikas",
+    "lead": "Kiekvienai dienai skirta viena juosta. Užveskite žymeklį ant juostos arba ją palieskite, kad pamatytumėte tos dienos duomenis.",
+    "cardTitle": "Būsena pagal dieną",
+    "earlier": "Ankstesnės dienos",
+    "later": "Vėlesnės dienos",
+    "loading": "Įkeliama būsena…",
+    "legend": "Žymėjimai",
+    "legendUp": "Veikia",
+    "legendDegraded": "Sutrikimas (neveikė trumpiau nei 60 minučių)",
+    "legendDown": "Prastova (60 minučių ar ilgiau)",
+    "legendNone": "Nėra duomenų",
+    "note": "Rodomi veikimo ir atsako laiko vidurkiai nuo stebėsenos pradžios. Puslapis sugeneruojamas iš naujo bent kartą per dieną, todėl jame gali dar nebūti naujausių patikrų duomenų."
+  },
+  "incidents": {
+    "eyebrow": "Istorija",
+    "title": "Ankstesni incidentai",
+    "lead": "Visos paslaugos, kurių prastovos užfiksuotos, ir visos tokių prastovų dienos. Naujausi įrašai rodomi pirmiausia."
+  },
+  "help": {
+    "title": "Reikia pagalbos?",
+    "text": "Jei pastebėjote, kad kažkas ne taip, mūsų komanda pasirengusi padėti. Parašykite pagalbos komandai el. paštu ir patikrinsime.",
+    "report": "Pranešti apie problemą",
+    "contact": "Kreiptis pagalbos",
+    "contactSubject": "Pagalba dėl būsenos puslapio"
+  },
+  "footer": {
+    "rights": "Visos teisės saugomos.",
+    "operatedBy": "Vivideo kuria ir administruoja Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Pagalbos centras",
+    "trust": "Pasitikėjimo centras",
+    "privacySite": "Privatumas",
+    "brand": "Prekių ženklas",
+    "community": "Bendruomenė",
+    "status": "Būsena",
+    "developers": "Kūrėjams",
+    "legalTitle": "Teisinė informacija",
+    "terms": "Paslaugų teikimo sąlygos",
+    "privacy": "Privatumo politika",
+    "contact": "Kreiptis pagalbos"
+  },
+  "js": {
+    "status": {
+      "up": "Veikia",
+      "degraded": "Sutrikimas",
+      "down": "Prastova",
+      "none": "Nėra duomenų",
+      "unknown": "Nežinoma"
+    },
+    "banner": {
+      "upTitle": "Visos sistemos veikia įprastai",
+      "upText": "Šiuo metu nežinome apie jokias problemas, turinčias įtakos mūsų sistemoms.",
+      "degradedTitle": "Kai kurių sistemų veikimas sutrikęs",
+      "degradedText": "Žinome apie kai kurių paslaugų našumo sutrikimus.",
+      "downTitle": "Susiduriame su sutrikimais",
+      "downText": "Kai kurios Vivideo paslaugos šiuo metu nepasiekiamos.",
+      "unknownTitle": "Būsenos duomenys nepasiekiami",
+      "unknownText": "Nepavyko įkelti naujausių patikrų duomenų. Bandykite dar kartą po kelių minučių."
+    },
+    "unavailable": "Nepasiekiama",
+    "upOfTotal": "{up} iš {total}",
+    "updated": "Duomenys atnaujinti: {time}",
+    "uptime": "Veikimo laikas: <b>{value}</b>",
+    "response": "Vid. atsako laikas: <b>{value}</b>",
+    "today": "Šiandien",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Neveikė: {duration}",
+    "incidentDown": "Paslaugos „{service}“ prastova",
+    "incidentDegraded": "Paslaugos „{service}“ našumo sutrikimas",
+    "incidentAffected": "Sutrikimo trukmė: {duration}",
+    "historyErrorTitle": "Nepavyko įkelti incidentų istorijos.",
+    "historyErrorText": "Bandykite dar kartą po kelių minučių.",
+    "noIncidentsTitle": "Ap incidentus nepranešta.",
+    "noIncidentsText": "Nuo stebėsenos pradžios neužfiksuota nė vienos paslaugos prastovos."
+  }
+}

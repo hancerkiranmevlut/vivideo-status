@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Status usług Vivideo",
+    "description": "Bieżący status każdej usługi Vivideo: czy działa, jaka jest jej dostępność i czas odpowiedzi oraz w których dniach wystąpiły przerwy w działaniu.",
+    "siteName": "Status usług Vivideo"
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "tag": "Status",
+    "language": "Język",
+    "report": "Zgłoś problem",
+    "reportSubject": "Zgłoszenie problemu",
+    "subscribe": "Subskrybuj aktualizacje",
+    "subscribeShort": "Subskrybuj",
+    "subscribeSubject": "Subskrypcja aktualizacji statusu",
+    "sections": "Strona statusu",
+    "overview": "Przegląd",
+    "services": "Usługi",
+    "incidents": "Historia incydentów",
+    "help": "Pomoc"
+  },
+  "hero": {
+    "eyebrow": "Status systemów",
+    "title": "Status usług Vivideo",
+    "lead": "Bieżący status każdej usługi Vivideo, jej dostępność i czas odpowiedzi oraz wszystkie dni z przerwami w działaniu. Każda usługa jest sprawdzana co 5 minut spoza infrastruktury serwerowej Vivideo.",
+    "loadingTitle": "Wczytywanie statusu…",
+    "loadingText": "Pobieranie wyników ostatnich kontroli."
+  },
+  "facts": {
+    "title": "Podsumowanie",
+    "count": "Monitorowane usługi",
+    "up": "Sprawne usługi",
+    "uptime": "Średnia dostępność",
+    "time": "Średni czas odpowiedzi",
+    "interval": "Częstotliwość kontroli",
+    "intervalValue": "Co 5 minut",
+    "since": "Monitorowanie od"
+  },
+  "services": {
+    "eyebrow": "Usługi",
+    "title": "Dostępność poszczególnych usług",
+    "lead": "Każdy słupek oznacza jeden dzień. Aby zobaczyć szczegóły dnia, wystarczy wskazać lub dotknąć słupka.",
+    "cardTitle": "Status według dni",
+    "earlier": "Wcześniejsze dni",
+    "later": "Późniejsze dni",
+    "loading": "Wczytywanie statusu…",
+    "legend": "Legenda",
+    "legendUp": "Sprawna",
+    "legendDegraded": "Ograniczone działanie (poniżej 60 minut niedostępności)",
+    "legendDown": "Niedostępność (60 minut lub więcej)",
+    "legendNone": "Brak danych",
+    "note": "Dostępność i czas odpowiedzi to średnie od początku monitorowania. Strona jest generowana na nowo co najmniej raz dziennie, więc może nie uwzględniać najnowszych wyników kontroli."
+  },
+  "incidents": {
+    "eyebrow": "Historia",
+    "title": "Historia incydentów",
+    "lead": "Wszystkie dni z odnotowaną niedostępnością w podziale na usługi, od najnowszych."
+  },
+  "help": {
+    "title": "Potrzebna pomoc?",
+    "text": "Jeśli coś wygląda nieprawidłowo, nasz zespół służy pomocą. Wystarczy napisać do działu wsparcia, a sprawdzimy sprawę.",
+    "report": "Zgłoś problem",
+    "contact": "Kontakt z pomocą",
+    "contactSubject": "Pomoc dotycząca strony statusu"
+  },
+  "footer": {
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "operatedBy": "Vivideo tworzy i obsługuje firma Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Centrum pomocy",
+    "trust": "Centrum zaufania",
+    "privacySite": "Prywatność",
+    "brand": "Marka",
+    "community": "Społeczność",
+    "status": "Stan systemu",
+    "developers": "Dla programistów",
+    "legalTitle": "Informacje prawne",
+    "terms": "Regulamin",
+    "privacy": "Polityka prywatności",
+    "contact": "Kontakt z pomocą"
+  },
+  "js": {
+    "status": {
+      "up": "Sprawna",
+      "degraded": "Ograniczona",
+      "down": "Niedostępność",
+      "none": "Brak danych",
+      "unknown": "Nieznany"
+    },
+    "banner": {
+      "upTitle": "Wszystkie systemy działają prawidłowo",
+      "upText": "Nie wiemy o żadnych problemach wpływających na działanie naszych systemów.",
+      "degradedTitle": "Niektóre systemy działają w ograniczonym zakresie",
+      "degradedText": "Wiemy o problemach z wydajnością niektórych usług.",
+      "downTitle": "Występują problemy",
+      "downText": "Niektóre usługi Vivideo są obecnie niedostępne.",
+      "unknownTitle": "Dane o statusie są niedostępne",
+      "unknownText": "Nie udało się wczytać wyników ostatnich kontroli. Prosimy spróbować ponownie za kilka minut."
+    },
+    "unavailable": "Niedostępne",
+    "upOfTotal": "{up} z {total}",
+    "updated": "Aktualizacja danych: {time}",
+    "uptime": "Dostępność: <b>{value}</b>",
+    "response": "Śr. czas odpowiedzi: <b>{value}</b>",
+    "today": "Dzisiaj",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Niedostępność: {duration}",
+    "incidentDown": "Niedostępność usługi {service}",
+    "incidentDegraded": "Obniżona wydajność usługi {service}",
+    "incidentAffected": "Czas trwania problemu: {duration}",
+    "historyErrorTitle": "Nie udało się wczytać historii incydentów.",
+    "historyErrorText": "Prosimy spróbować ponownie za kilka minut.",
+    "noIncidentsTitle": "Nie zgłoszono żadnych incydentów.",
+    "noIncidentsText": "Od początku monitorowania nie odnotowano niedostępności żadnej usługi."
+  }
+}

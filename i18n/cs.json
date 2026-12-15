@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Stav služeb Vivideo",
+    "description": "Aktuální stav všech služeb Vivideo: zda jsou právě v provozu, jejich dostupnost, doba odezvy a všechny dny s výpadkem.",
+    "siteName": "Stav služeb Vivideo"
+  },
+  "nav": {
+    "skip": "Přeskočit na obsah",
+    "tag": "Stav",
+    "language": "Jazyk",
+    "report": "Nahlásit problém",
+    "reportSubject": "Nahlášení problému",
+    "subscribe": "Odebírat aktualizace",
+    "subscribeShort": "Odebírat",
+    "subscribeSubject": "Odběr aktualizací stavu",
+    "sections": "Stavová stránka",
+    "overview": "Přehled",
+    "services": "Služby",
+    "incidents": "Minulé incidenty",
+    "help": "Nápověda"
+  },
+  "hero": {
+    "eyebrow": "Stav systému",
+    "title": "Stav služeb Vivideo",
+    "lead": "Zda je každá služba Vivideo právě v provozu, jakou má dostupnost a dobu odezvy a ve kterých dnech došlo k výpadku. Každou službu kontrolujeme každých 5 minut z místa mimo vlastní servery Vivideo.",
+    "loadingTitle": "Načítá se stav…",
+    "loadingText": "Načítají se výsledky posledních kontrol."
+  },
+  "facts": {
+    "title": "Stručný přehled",
+    "count": "Sledované služby",
+    "up": "Služby v provozu",
+    "uptime": "Průměrná dostupnost",
+    "time": "Průměrná doba odezvy",
+    "interval": "Interval kontrol",
+    "intervalValue": "Každých 5 minut",
+    "since": "Sledováno od"
+  },
+  "services": {
+    "eyebrow": "Služby",
+    "title": "Dostupnost podle služeb",
+    "lead": "Každý sloupek označuje jeden den. Najeďte na něj ukazatelem nebo na něj klepněte a zobrazí se údaje za daný den.",
+    "cardTitle": "Stav po dnech",
+    "earlier": "Dřívější dny",
+    "later": "Pozdější dny",
+    "loading": "Načítá se stav…",
+    "legend": "Legenda",
+    "legendUp": "V provozu",
+    "legendDegraded": "Omezený provoz (výpadek kratší než 60 minut)",
+    "legendDown": "Výpadek (60 minut nebo více)",
+    "legendNone": "Bez dat",
+    "note": "Dostupnost a doba odezvy jsou průměry od začátku sledování. Stránka se znovu generuje alespoň jednou denně, takže nemusí obsahovat výsledky nejnovějších kontrol."
+  },
+  "incidents": {
+    "eyebrow": "Historie",
+    "title": "Minulé incidenty",
+    "lead": "Všechny služby a dny se zaznamenaným výpadkem, od nejnovějších."
+  },
+  "help": {
+    "title": "Potřebujete pomoc?",
+    "text": "Pokud se vám něco nezdá, náš tým vám pomůže. Napište na podporu a podíváme se na to.",
+    "report": "Nahlásit problém",
+    "contact": "Kontaktovat podporu",
+    "contactSubject": "Pomoc se stavovou stránkou"
+  },
+  "footer": {
+    "rights": "Všechna práva vyhrazena.",
+    "operatedBy": "Vivideo vyvíjí a provozuje společnost Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Centrum nápovědy",
+    "trust": "Centrum důvěry",
+    "privacySite": "Ochrana soukromí",
+    "brand": "Značka",
+    "community": "Komunita",
+    "status": "Stav",
+    "developers": "Pro vývojáře",
+    "legalTitle": "Právní informace",
+    "terms": "Podmínky služby",
+    "privacy": "Zásady ochrany osobních údajů",
+    "contact": "Kontaktovat podporu"
+  },
+  "js": {
+    "status": {
+      "up": "V provozu",
+      "degraded": "Omezený provoz",
+      "down": "Výpadek",
+      "none": "Bez dat",
+      "unknown": "Neznámý"
+    },
+    "banner": {
+      "upTitle": "Vše je plně v provozu",
+      "upText": "Nevíme o žádných problémech, které by ovlivňovaly naše systémy.",
+      "degradedTitle": "Některé systémy mají omezený provoz",
+      "degradedText": "Víme o problémech s výkonem, které ovlivňují některé služby.",
+      "downTitle": "Máme provozní potíže",
+      "downText": "Některé služby Vivideo jsou momentálně nedostupné.",
+      "unknownTitle": "Údaje o stavu nejsou dostupné",
+      "unknownText": "Výsledky posledních kontrol se nepodařilo načíst. Zkuste to znovu za několik minut."
+    },
+    "unavailable": "Nedostupné",
+    "upOfTotal": "{up} z {total}",
+    "updated": "Aktualizace dat: {time}",
+    "uptime": "Dostupnost <b>{value}</b>",
+    "response": "Prům. doba odezvy <b>{value}</b>",
+    "today": "Dnes",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Výpadek: {duration}",
+    "incidentDown": "Výpadek služby {service}",
+    "incidentDegraded": "Snížený výkon služby {service}",
+    "incidentAffected": "Doba ovlivnění: {duration}",
+    "historyErrorTitle": "Historii incidentů se nepodařilo načíst.",
+    "historyErrorText": "Zkuste to znovu za několik minut.",
+    "noIncidentsTitle": "Nebyly hlášeny žádné incidenty.",
+    "noIncidentsText": "Od začátku sledování nebyl u žádné služby zaznamenán výpadek."
+  }
+}

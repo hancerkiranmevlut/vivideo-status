@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Status Vivideo",
+    "description": "Status terkini setiap layanan Vivideo: apakah layanan sedang beroperasi, waktu aktif dan waktu responsnya, serta setiap hari saat layanan tidak tersedia.",
+    "siteName": "Status Vivideo"
+  },
+  "nav": {
+    "skip": "Langsung ke konten",
+    "tag": "Status",
+    "language": "Bahasa",
+    "report": "Laporkan masalah",
+    "reportSubject": "Laporkan masalah",
+    "subscribe": "Langganan pembaruan",
+    "subscribeShort": "Berlangganan",
+    "subscribeSubject": "Berlangganan pembaruan status",
+    "sections": "Halaman status",
+    "overview": "Ringkasan",
+    "services": "Layanan",
+    "incidents": "Riwayat insiden",
+    "help": "Bantuan"
+  },
+  "hero": {
+    "eyebrow": "Status sistem",
+    "title": "Status Vivideo",
+    "lead": "Lihat apakah setiap layanan Vivideo sedang beroperasi, waktu aktif dan waktu responsnya, serta setiap hari saat layanan tidak tersedia. Setiap layanan diperiksa setiap 5 menit dari luar server Vivideo.",
+    "loadingTitle": "Memuat status…",
+    "loadingText": "Mengambil hasil pemeriksaan terbaru."
+  },
+  "facts": {
+    "title": "Sekilas",
+    "count": "Layanan yang dipantau",
+    "up": "Layanan yang beroperasi",
+    "uptime": "Rata-rata waktu aktif",
+    "time": "Rata-rata waktu respons",
+    "interval": "Interval pemeriksaan",
+    "intervalValue": "Setiap 5 menit",
+    "since": "Dipantau sejak"
+  },
+  "services": {
+    "eyebrow": "Layanan",
+    "title": "Waktu aktif per layanan",
+    "lead": "Satu batang per hari. Arahkan kursor ke batang atau ketuk batang untuk melihat status hari itu.",
+    "cardTitle": "Status harian",
+    "earlier": "Hari sebelumnya",
+    "later": "Hari berikutnya",
+    "loading": "Memuat status…",
+    "legend": "Keterangan",
+    "legendUp": "Operasional",
+    "legendDegraded": "Kinerja menurun (tidak tersedia kurang dari 60 menit)",
+    "legendDown": "Tidak tersedia (60 menit atau lebih)",
+    "legendNone": "Tidak ada data",
+    "note": "Waktu aktif dan waktu respons dihitung sebagai rata-rata sejak pemantauan dimulai. Halaman ini dibuat ulang setidaknya sekali sehari, sehingga hasil pemeriksaan terbaru mungkin belum tampil."
+  },
+  "incidents": {
+    "eyebrow": "Riwayat",
+    "title": "Riwayat insiden",
+    "lead": "Semua layanan dan hari dengan catatan ketidaktersediaan, diurutkan dari yang terbaru."
+  },
+  "help": {
+    "title": "Perlu bantuan?",
+    "text": "Jika ada yang tampak tidak beres, tim kami siap membantu. Kirim email ke tim dukungan dan kami akan memeriksanya.",
+    "report": "Laporkan masalah",
+    "contact": "Hubungi dukungan",
+    "contactSubject": "Bantuan halaman status"
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi sepenuhnya.",
+    "operatedBy": "Vivideo dikembangkan dan dioperasikan oleh Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Pusat Bantuan",
+    "trust": "Pusat Kepercayaan",
+    "privacySite": "Privasi",
+    "brand": "Merek",
+    "community": "Komunitas",
+    "status": "Status",
+    "developers": "Pengembang",
+    "legalTitle": "Hukum",
+    "terms": "Ketentuan Layanan",
+    "privacy": "Kebijakan Privasi",
+    "contact": "Hubungi tim dukungan"
+  },
+  "js": {
+    "status": {
+      "up": "Operasional",
+      "degraded": "Kinerja menurun",
+      "down": "Tidak tersedia",
+      "none": "Tidak ada data",
+      "unknown": "Tidak diketahui"
+    },
+    "banner": {
+      "upTitle": "Semua sistem beroperasi normal",
+      "upText": "Kami tidak mengetahui adanya masalah yang memengaruhi sistem kami.",
+      "degradedTitle": "Kinerja beberapa sistem menurun",
+      "degradedText": "Kami mengetahui adanya masalah kinerja yang memengaruhi beberapa layanan.",
+      "downTitle": "Kami sedang mengalami gangguan",
+      "downText": "Beberapa layanan Vivideo saat ini tidak tersedia.",
+      "unknownTitle": "Data status tidak tersedia",
+      "unknownText": "Hasil pemeriksaan terbaru tidak dapat dimuat. Coba lagi dalam beberapa menit."
+    },
+    "unavailable": "Tidak tersedia",
+    "upOfTotal": "{up} dari {total}",
+    "updated": "Data diperbarui: {time}",
+    "uptime": "Waktu aktif <b>{value}</b>",
+    "response": "Rata-rata waktu respons <b>{value}</b>",
+    "today": "Hari ini",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Tidak tersedia selama {duration}",
+    "incidentDown": "{service} tidak tersedia",
+    "incidentDegraded": "Kinerja {service} menurun",
+    "incidentAffected": "Terdampak selama {duration}",
+    "historyErrorTitle": "Riwayat insiden tidak dapat dimuat.",
+    "historyErrorText": "Coba lagi dalam beberapa menit.",
+    "noIncidentsTitle": "Tidak ada insiden yang dilaporkan.",
+    "noIncidentsText": "Sejak pemantauan dimulai, tidak ada catatan ketidaktersediaan pada layanan mana pun."
+  }
+}

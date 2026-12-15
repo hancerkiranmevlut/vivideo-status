@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Vivideon tilasivu",
+    "description": "Kaikkien Vivideon palvelujen ajantasainen tila: toimivatko ne juuri nyt, mikä on niiden käytettävyys ja vasteaika sekä minä päivinä niissä on ollut käyttökatkoja.",
+    "siteName": "Vivideon tilasivu"
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "tag": "Tila",
+    "language": "Kieli",
+    "report": "Ilmoita ongelmasta",
+    "reportSubject": "Ongelmailmoitus",
+    "subscribe": "Tilaa tilapäivitykset",
+    "subscribeShort": "Tilaa",
+    "subscribeSubject": "Tilapäivitysten tilaus",
+    "sections": "Tilasivu",
+    "overview": "Yleiskatsaus",
+    "services": "Palvelut",
+    "incidents": "Aiemmat häiriöt",
+    "help": "Ohjeet"
+  },
+  "hero": {
+    "eyebrow": "Järjestelmän tila",
+    "title": "Vivideon tilasivu",
+    "lead": "Näet, toimivatko Vivideon palvelut juuri nyt, mikä on niiden käytettävyys ja vasteaika sekä minä päivinä niissä on ollut käyttökatkoja. Jokainen palvelu tarkistetaan 5 minuutin välein Vivideon omien palvelinten ulkopuolelta.",
+    "loadingTitle": "Ladataan tilatietoja…",
+    "loadingText": "Haetaan uusimpien tarkistusten tuloksia."
+  },
+  "facts": {
+    "title": "Yhteenveto",
+    "count": "Valvottuja palveluja",
+    "up": "Toimivia palveluja",
+    "uptime": "Keskimääräinen käytettävyys",
+    "time": "Keskimääräinen vasteaika",
+    "interval": "Tarkistusväli",
+    "intervalValue": "5 minuutin välein",
+    "since": "Valvonta alkanut"
+  },
+  "services": {
+    "eyebrow": "Palvelut",
+    "title": "Palvelukohtainen käytettävyys",
+    "lead": "Yksi palkki päivää kohti. Päivän tiedot näkyvät, kun palkkia osoittaa tai napauttaa.",
+    "cardTitle": "Päiväkohtainen tila",
+    "earlier": "Aiemmat päivät",
+    "later": "Myöhemmät päivät",
+    "loading": "Ladataan tilatietoja…",
+    "legend": "Selite",
+    "legendUp": "Toiminnassa",
+    "legendDegraded": "Heikentynyt (katko alle 60 minuuttia)",
+    "legendDown": "Käyttökatko (vähintään 60 minuuttia)",
+    "legendNone": "Ei tietoja",
+    "note": "Käytettävyys ja vasteaika ovat valvonnan alusta laskettuja keskiarvoja. Sivu luodaan uudelleen vähintään kerran päivässä, joten uusimmat tarkistustulokset eivät välttämättä vielä näy."
+  },
+  "incidents": {
+    "eyebrow": "Historia",
+    "title": "Aiemmat häiriöt",
+    "lead": "Kaikki palvelut ja päivät, joilta on kirjattu käyttökatkoja, uusimmat ensin."
+  },
+  "help": {
+    "title": "Tarvitsetteko apua?",
+    "text": "Jos jokin vaikuttaa olevan vialla, tiimimme auttaa. Lähettäkää sähköpostia tukeen, niin selvitämme asian.",
+    "report": "Ilmoita ongelmasta",
+    "contact": "Ota yhteyttä tukeen",
+    "contactSubject": "Tilasivun tuki"
+  },
+  "footer": {
+    "rights": "Kaikki oikeudet pidätetään.",
+    "operatedBy": "Vivideon kehittäjä ja ylläpitäjä on Vazo, Inc.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Ohjekeskus",
+    "trust": "Luottamuskeskus",
+    "privacySite": "Tietosuoja",
+    "brand": "Brändi",
+    "community": "Yhteisö",
+    "status": "Tila",
+    "developers": "Kehittäjät",
+    "legalTitle": "Oikeudelliset tiedot",
+    "terms": "Käyttöehdot",
+    "privacy": "Tietosuojakäytäntö",
+    "contact": "Ota yhteyttä tukeen"
+  },
+  "js": {
+    "status": {
+      "up": "Toiminnassa",
+      "degraded": "Heikentynyt",
+      "down": "Käyttökatko",
+      "none": "Ei tietoja",
+      "unknown": "Tuntematon"
+    },
+    "banner": {
+      "upTitle": "Kaikki järjestelmät toimivat normaalisti",
+      "upText": "Tiedossamme ei ole järjestelmiimme vaikuttavia ongelmia.",
+      "degradedTitle": "Joidenkin järjestelmien suorituskyky on heikentynyt",
+      "degradedText": "Tiedossamme on suorituskykyongelmia, jotka vaikuttavat joihinkin palveluihin.",
+      "downTitle": "Palveluissa on ongelmia",
+      "downText": "Osa Vivideon palveluista ei ole tällä hetkellä käytettävissä.",
+      "unknownTitle": "Tilatietoja ei ole saatavilla",
+      "unknownText": "Uusimpia tarkistustuloksia ei voitu ladata. Yrittäkää uudelleen muutaman minuutin kuluttua."
+    },
+    "unavailable": "Ei saatavilla",
+    "upOfTotal": "{up} / {total}",
+    "updated": "Tiedot päivitetty: {time}",
+    "uptime": "Käytettävyys <b>{value}</b>",
+    "response": "Keskim. vasteaika <b>{value}</b>",
+    "today": "Tänään",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Käyttökatkon kesto: {duration}",
+    "incidentDown": "Käyttökatko palvelussa {service}",
+    "incidentDegraded": "Heikentynyt suorituskyky palvelussa {service}",
+    "incidentAffected": "Vaikutuksen kesto: {duration}",
+    "historyErrorTitle": "Häiriöhistoriaa ei voitu ladata.",
+    "historyErrorText": "Yrittäkää uudelleen muutaman minuutin kuluttua.",
+    "noIncidentsTitle": "Häiriöitä ei ole ilmoitettu.",
+    "noIncidentsText": "Yhdessäkään palvelussa ei ole kirjattu käyttökatkoja valvonnan aloittamisen jälkeen."
+  }
+}

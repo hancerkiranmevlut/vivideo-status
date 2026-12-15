@@ -38,6 +38,42 @@ A JSON array with one object per monitored service:
 - `time`: average response time in milliseconds since monitoring began. `timeDay`, `timeWeek`, `timeMonth` and `timeYear` cover the same periods.
 - `dailyMinutesDown`: minutes of downtime per day, keyed by date (`YYYY-MM-DD`). A day that is missing had no downtime.
 
+## Languages
+
+The page is the same in 30 languages; only the words differ. The data (summary.json) is the same for all.
+English is at the root, every other language under its own folder.
+
+- English (en): https://status.vivideo.ai/
+- العربية (ar): https://status.vivideo.ai/ar/
+- Български (bg): https://status.vivideo.ai/bg/
+- 汉语 (zh-Hans): https://status.vivideo.ai/zh-hans/
+- Čeština (cs): https://status.vivideo.ai/cs/
+- Dansk (da): https://status.vivideo.ai/da/
+- Nederlands (nl): https://status.vivideo.ai/nl/
+- Suomi (fi): https://status.vivideo.ai/fi/
+- Français (fr): https://status.vivideo.ai/fr/
+- Deutsch (de): https://status.vivideo.ai/de/
+- Ελληνικά (el): https://status.vivideo.ai/el/
+- עברית (he): https://status.vivideo.ai/he/
+- हिन्दी (hi): https://status.vivideo.ai/hi/
+- Magyar (hu): https://status.vivideo.ai/hu/
+- Bahasa Indonesia (id): https://status.vivideo.ai/id/
+- Italiano (it): https://status.vivideo.ai/it/
+- 日本語 (ja): https://status.vivideo.ai/ja/
+- 한국어 (ko): https://status.vivideo.ai/ko/
+- Lietuvių (lt): https://status.vivideo.ai/lt/
+- Norsk (no): https://status.vivideo.ai/no/
+- Polski (pl): https://status.vivideo.ai/pl/
+- Português (pt-BR): https://status.vivideo.ai/pt-br/
+- Română (ro): https://status.vivideo.ai/ro/
+- Русский (ru): https://status.vivideo.ai/ru/
+- Español (es): https://status.vivideo.ai/es/
+- Svenska (sv): https://status.vivideo.ai/sv/
+- ไทย (th): https://status.vivideo.ai/th/
+- Türkçe (tr): https://status.vivideo.ai/tr/
+- Українська (uk): https://status.vivideo.ai/uk/
+- Tiếng Việt (vi): https://status.vivideo.ai/vi/
+
 ## Related
 
 - [Vivideo](https://vivideo.ai): the product website. Its own summary for AI assistants is at https://vivideo.ai/llms.txt.

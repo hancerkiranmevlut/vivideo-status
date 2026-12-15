@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Trang trạng thái Vivideo",
+    "description": "Trạng thái theo thời gian thực của từng dịch vụ Vivideo: dịch vụ hiện có hoạt động hay không, tỷ lệ hoạt động, thời gian phản hồi và tất cả các ngày bị gián đoạn.",
+    "siteName": "Trang trạng thái Vivideo"
+  },
+  "nav": {
+    "skip": "Chuyển đến nội dung",
+    "tag": "Trạng thái",
+    "language": "Ngôn ngữ",
+    "report": "Báo cáo sự cố",
+    "reportSubject": "Báo cáo sự cố",
+    "subscribe": "Đăng ký nhận cập nhật",
+    "subscribeShort": "Đăng ký",
+    "subscribeSubject": "Đăng ký nhận cập nhật trạng thái",
+    "sections": "Trang trạng thái",
+    "overview": "Tổng quan",
+    "services": "Dịch vụ",
+    "incidents": "Sự cố trước đây",
+    "help": "Trợ giúp"
+  },
+  "hero": {
+    "eyebrow": "Trạng thái hệ thống",
+    "title": "Trang trạng thái Vivideo",
+    "lead": "Xem từng dịch vụ Vivideo hiện có hoạt động hay không, tỷ lệ hoạt động, thời gian phản hồi và tất cả các ngày bị gián đoạn. Mỗi dịch vụ được kiểm tra 5 phút một lần từ bên ngoài hệ thống máy chủ của Vivideo.",
+    "loadingTitle": "Đang tải trạng thái…",
+    "loadingText": "Đang lấy kết quả kiểm tra mới nhất."
+  },
+  "facts": {
+    "title": "Tóm tắt",
+    "count": "Dịch vụ được giám sát",
+    "up": "Dịch vụ hoạt động bình thường",
+    "uptime": "Tỷ lệ hoạt động trung bình",
+    "time": "Thời gian phản hồi trung bình",
+    "interval": "Chu kỳ kiểm tra",
+    "intervalValue": "5 phút một lần",
+    "since": "Giám sát từ"
+  },
+  "services": {
+    "eyebrow": "Dịch vụ",
+    "title": "Tỷ lệ hoạt động theo dịch vụ",
+    "lead": "Mỗi thanh tương ứng với một ngày. Di chuột qua hoặc chạm vào thanh để xem trạng thái ngày đó.",
+    "cardTitle": "Trạng thái theo ngày",
+    "earlier": "Các ngày trước",
+    "later": "Các ngày sau",
+    "loading": "Đang tải trạng thái…",
+    "legend": "Chú giải",
+    "legendUp": "Hoạt động bình thường",
+    "legendDegraded": "Suy giảm (gián đoạn dưới 60 phút)",
+    "legendDown": "Gián đoạn (từ 60 phút trở lên)",
+    "legendNone": "Không có dữ liệu",
+    "note": "Tỷ lệ hoạt động và thời gian phản hồi là các giá trị trung bình kể từ khi bắt đầu giám sát. Trang được tạo lại ít nhất một lần mỗi ngày, nên có thể chưa phản ánh kết quả kiểm tra mới nhất."
+  },
+  "incidents": {
+    "eyebrow": "Lịch sử",
+    "title": "Sự cố trước đây",
+    "lead": "Tất cả các ngày có ghi nhận gián đoạn theo từng dịch vụ, xếp từ mới nhất."
+  },
+  "help": {
+    "title": "Cần trợ giúp?",
+    "text": "Nếu nhận thấy điều gì bất thường, vui lòng gửi email cho bộ phận hỗ trợ. Đội ngũ của chúng tôi sẽ kiểm tra.",
+    "report": "Báo cáo sự cố",
+    "contact": "Liên hệ hỗ trợ",
+    "contactSubject": "Hỗ trợ về trang trạng thái"
+  },
+  "footer": {
+    "rights": "Bảo lưu mọi quyền.",
+    "operatedBy": "Vivideo do Vazo, Inc. phát triển và vận hành.",
+    "familyTitle": "Vivideo",
+    "vivideo": "Vivideo",
+    "help": "Trung tâm trợ giúp",
+    "trust": "Trung tâm tin cậy",
+    "privacySite": "Quyền riêng tư",
+    "brand": "Thương hiệu",
+    "community": "Cộng đồng",
+    "status": "Trạng thái",
+    "developers": "Nhà phát triển",
+    "legalTitle": "Pháp lý",
+    "terms": "Điều khoản dịch vụ",
+    "privacy": "Chính sách quyền riêng tư",
+    "contact": "Liên hệ hỗ trợ"
+  },
+  "js": {
+    "status": {
+      "up": "Bình thường",
+      "degraded": "Suy giảm",
+      "down": "Gián đoạn",
+      "none": "Không có dữ liệu",
+      "unknown": "Chưa rõ"
+    },
+    "banner": {
+      "upTitle": "Tất cả hệ thống hoạt động bình thường",
+      "upText": "Chúng tôi chưa ghi nhận vấn đề nào ảnh hưởng đến các hệ thống.",
+      "degradedTitle": "Một số hệ thống bị suy giảm hiệu năng",
+      "degradedText": "Chúng tôi đã ghi nhận vấn đề về hiệu năng ảnh hưởng đến một số dịch vụ.",
+      "downTitle": "Hệ thống đang gặp sự cố",
+      "downText": "Hiện không thể sử dụng một số dịch vụ Vivideo.",
+      "unknownTitle": "Không có dữ liệu trạng thái",
+      "unknownText": "Không thể tải kết quả kiểm tra mới nhất. Vui lòng thử lại sau vài phút."
+    },
+    "unavailable": "Không khả dụng",
+    "upOfTotal": "{up} trên {total}",
+    "updated": "Dữ liệu cập nhật: {time}",
+    "uptime": "Tỷ lệ hoạt động: <b>{value}</b>",
+    "response": "Phản hồi trung bình: <b>{value}</b>",
+    "today": "Hôm nay",
+    "stripLabel": "{service}, {days}, {range}: {counts}",
+    "stripCount": "{status}: {count}",
+    "tipDown": "Gián đoạn trong {duration}",
+    "incidentDown": "Gián đoạn dịch vụ {service}",
+    "incidentDegraded": "Suy giảm hiệu năng ở {service}",
+    "incidentAffected": "Bị ảnh hưởng trong {duration}",
+    "historyErrorTitle": "Không thể tải lịch sử sự cố.",
+    "historyErrorText": "Vui lòng thử lại sau vài phút.",
+    "noIncidentsTitle": "Không có sự cố nào được báo cáo.",
+    "noIncidentsText": "Chưa ghi nhận gián đoạn ở bất kỳ dịch vụ nào kể từ khi bắt đầu giám sát."
+  }
+}
