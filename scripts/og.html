@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Link-preview image (custom-site/og.jpg, 1200x630), made the way the trust center makes its own. Plain on purpose:
+     logo, title, the facts that matter most, the URL. Render it again after changing this file:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+       --allow-file-access-from-files --window-size=1200,630 --screenshot=/tmp/og.png scripts/og.html
+     then save /tmp/og.png as custom-site/og.jpg (quality ~88), e.g. sips -s format jpeg -s formatOptions 88 /tmp/og.png --out custom-site/og.jpg -->
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Display'; src: url('../custom-site/fonts/plus-jakarta-sans-latin-600-800.woff2') format('woff2'); font-weight: 600 800; }
+  @font-face { font-family: 'Body'; src: url('../custom-site/fonts/hanken-grotesk-latin-400-700.woff2') format('woff2'); font-weight: 400 700; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; background: #0b0b0d; color: #ededf0; font-family: 'Body', sans-serif; overflow: hidden; }
+  .in { position: absolute; inset: 0; padding: 72px 80px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(255,255,255,.1); }
+  .logo { display: flex; align-items: center; gap: 14px; font-family: 'Display'; font-weight: 700; font-size: 36px; letter-spacing: -0.02em; }
+  .logo img { width: 46px; height: 46px; }
+  .tag { font-family: 'Body'; font-weight: 600; font-size: 24px; color: #b7b7c0; border-left: 2px solid rgba(255,255,255,.25); padding-left: 16px; margin-left: 4px; }
+  h1 { font-family: 'Display'; font-weight: 700; font-size: 72px; line-height: 1.08; letter-spacing: -0.025em; max-width: 900px; }
+  .foot { display: flex; gap: 14px; align-items: center; }
+  .fact { font-weight: 600; font-size: 22px; color: #ededf0; border: 1px solid rgba(255,255,255,.2); border-radius: 6px; padding: 10px 16px; }
+  .url { margin-left: auto; font-weight: 600; font-size: 26px; color: #b7b7c0; }
+</style>
+<div class="in">
+  <div class="logo"><img src="../custom-site/vivideo-logo.webp" alt=""><span>Vivideo</span><span class="tag">Status</span></div>
+  <h1>Live status of every Vivideo service</h1>
+  <div class="foot">
+    <span class="fact">Checked every 5 minutes</span><span class="fact">Uptime and response times</span><span class="fact">Incident history</span>
+    <span class="url">status.vivideo.ai</span>
+  </div>
+</div>
+</html>
