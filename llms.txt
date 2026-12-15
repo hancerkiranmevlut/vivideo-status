@@ -24,8 +24,8 @@ This file explains the status page. It does not say what the status is right now
 
 ## What the page shows
 
-- **Banner.** "We're fully operational" when every service is up, "Some systems are degraded" when at least one service is degraded and none is down, "We are experiencing issues" when at least one service is down.
-- **System status.** One row per service with its uptime and a bar for each day. A day is "Operational" with no downtime, "Degraded" with under 60 minutes of downtime, and "Downtime" with 60 minutes or more.
+- **Banner.** "We're fully operational" when every service is up, "Some systems are degraded" when at least one service is degraded and none is down, "We are experiencing issues" when at least one service is down, "Status data is unavailable" when summary.json could not be loaded.
+- **System status.** One row per service with its current status, uptime, average response time and a bar for each day (90 days, 30 on phones). A day is "Operational" with no downtime, "Degraded" with under 60 minutes of downtime, "Downtime" with 60 minutes or more, and "No data" before monitoring began on 2026-08-19.
 - **Past incidents.** One entry for each service and day that had downtime, with the number of minutes affected. "No incidents reported." means no downtime has been recorded.
 
 ## summary.json
